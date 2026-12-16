@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:01:35.978222+00:00",
+ "generated_at": "2026-12-16T08:25:56.890607+00:00",
  "methodology": {
   "candidates_compared": [
    {
@@ -1546,8 +1546,8 @@
      "eloHome": 1795,
      "eloAway": 2007
     },
-    "pHome": 18.4,
-    "pAway": 81.6,
+    "pHome": 18.5,
+    "pAway": 81.5,
     "predicted": "France"
    },
    {
@@ -1754,8 +1754,8 @@
      "eloHome": 1810,
      "eloAway": 1961
     },
-    "pHome": 24.0,
-    "pAway": 76.0,
+    "pHome": 24.1,
+    "pAway": 75.9,
     "predicted": "Belgium"
    },
    {
@@ -1912,8 +1912,8 @@
      "eloHome": 1974,
      "eloAway": 2007
     },
-    "pHome": 31.7,
-    "pAway": 68.3,
+    "pHome": 31.8,
+    "pAway": 68.2,
     "predicted": "France"
    },
    {
@@ -2016,8 +2016,8 @@
      "eloHome": 1945,
      "eloAway": 2129
     },
-    "pHome": 23.5,
-    "pAway": 76.5,
+    "pHome": 23.6,
+    "pAway": 76.4,
     "predicted": "England"
    },
    {
@@ -2174,8 +2174,8 @@
      "eloHome": 2129,
      "eloAway": 2126
     },
-    "pHome": 49.1,
-    "pAway": 50.9,
+    "pHome": 49.0,
+    "pAway": 51.0,
     "predicted": "Argentina"
    }
   ],
@@ -2227,25 +2227,25 @@
     "eloHome": 2188,
     "eloAway": 2126
    },
-   "pHome": 58.0,
-   "pAway": 42.0,
+   "pHome": 57.9,
+   "pAway": 42.1,
    "predicted": "Spain"
   }
  },
  "champion_probs": {
-  "Spain": 39.4,
-  "Argentina": 29.5,
-  "England": 19.2,
-  "France": 7.5,
-  "Belgium": 1.5,
-  "Brazil": 1.0,
-  "Morocco": 0.8,
+  "Spain": 38.6,
+  "Argentina": 28.6,
+  "England": 19.3,
+  "France": 8.4,
+  "Belgium": 1.7,
+  "Brazil": 1.2,
+  "Morocco": 1.0,
+  "Colombia": 0.4,
   "Portugal": 0.4,
-  "Colombia": 0.2,
   "Switzerland": 0.2,
   "Paraguay": 0.1,
-  "Canada": 0.0,
+  "Mexico": 0.1,
   "Norway": 0.0,
-  "Mexico": 0.0
+  "Egypt": 0.0
  }
 }
