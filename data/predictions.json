@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:07:09.065691+00:00",
+ "generated_at": "2026-12-23T12:56:35.994952+00:00",
  "methodology": {
   "candidates_compared": [
    {
@@ -3515,18 +3515,19 @@
  },
  "champion_probs": {
   "Spain": 41.4,
-  "Argentina": 28.4,
-  "England": 17.2,
-  "France": 7.9,
-  "Brazil": 1.2,
-  "Morocco": 1.2,
+  "Argentina": 27.3,
+  "England": 18.3,
+  "France": 8.5,
   "Belgium": 1.1,
-  "Portugal": 0.7,
-  "Switzerland": 0.3,
+  "Brazil": 1.1,
+  "Morocco": 0.8,
+  "Portugal": 0.5,
   "Colombia": 0.3,
+  "Switzerland": 0.2,
   "Norway": 0.1,
   "Paraguay": 0.1,
-  "Egypt": 0.0,
-  "Mexico": 0.0
+  "Canada": 0.1,
+  "Mexico": 0.1,
+  "United States": 0.0
  }
 }
