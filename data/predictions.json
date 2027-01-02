@@ -1,3533 +1,1872 @@
 {
- "generated_at": "2027-01-01T23:03:36.396898+00:00",
- "methodology": {
-  "candidates_compared": [
-   {
-    "model": "LogisticRegression",
-    "holdout_matches": 102,
-    "accuracy": 62.7,
-    "log_loss": 0.8682,
-    "brier": 0.5152
-   },
-   {
-    "model": "LDA",
-    "holdout_matches": 102,
-    "accuracy": 62.7,
-    "log_loss": 0.8696,
-    "brier": 0.5156
-   },
-   {
-    "model": "RandomForest",
-    "holdout_matches": 102,
-    "accuracy": 60.8,
-    "log_loss": 0.8982,
-    "brier": 0.5296
-   },
-   {
-    "model": "ExtraTrees",
-    "holdout_matches": 102,
-    "accuracy": 63.7,
-    "log_loss": 0.8982,
-    "brier": 0.5262
-   },
-   {
-    "model": "BaggedTrees",
-    "holdout_matches": 102,
-    "accuracy": 59.8,
-    "log_loss": 0.9272,
-    "brier": 0.5497
-   },
-   {
-    "model": "GradientBoosting",
-    "holdout_matches": 102,
-    "accuracy": 63.7,
-    "log_loss": 0.9087,
-    "brier": 0.5329
-   },
-   {
-    "model": "HistGradBoost",
-    "holdout_matches": 102,
-    "accuracy": 60.8,
-    "log_loss": 0.9168,
-    "brier": 0.5367
-   },
-   {
-    "model": "KNN(k=75)",
-    "holdout_matches": 102,
-    "accuracy": 58.8,
-    "log_loss": 0.9109,
-    "brier": 0.5398
-   },
-   {
-    "model": "SVM-RBF",
-    "holdout_matches": 102,
-    "accuracy": 60.8,
-    "log_loss": 0.8993,
-    "brier": 0.5294
-   },
-   {
-    "model": "NeuralNet-MLP",
-    "holdout_matches": 102,
-    "accuracy": 60.8,
-    "log_loss": 0.9176,
-    "brier": 0.545
-   },
-   {
-    "model": "XGBoost",
-    "holdout_matches": 102,
-    "accuracy": 54.9,
-    "log_loss": 0.9871,
-    "brier": 0.5758
-   },
-   {
-    "model": "Ensemble(soft-vote)",
-    "holdout_matches": 102,
-    "accuracy": 62.7,
-    "log_loss": 0.8992,
-    "brier": 0.5295
-   },
-   {
-    "model": "PoissonGoals(ref)",
-    "holdout_matches": 102,
-    "accuracy": 62.7,
-    "log_loss": 0.8618,
-    "brier": 0.5053
-   }
+  "archive": true,
+  "completed_on": "2026-07-19",
+  "results_verified_on": "2027-01-02",
+  "sources": {
+    "knockout": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums",
+    "group_scores": "https://github.com/martj42/international_results/blob/master/results.csv",
+    "group_crosscheck": "https://www.sportingnews.com/us/soccer/news/world-cup-2026-standings-table-live-updated-groups/8c2619077197f0ec1b77d9fb"
+  },
+  "standings": {
+    "A": [
+      {
+        "team": "Mexico",
+        "mp": 3,
+        "pts": 9,
+        "gf": 6,
+        "ga": 0,
+        "gd": 6,
+        "qualified": true
+      },
+      {
+        "team": "South Africa",
+        "mp": 3,
+        "pts": 4,
+        "gf": 2,
+        "ga": 3,
+        "gd": -1,
+        "qualified": true
+      },
+      {
+        "team": "South Korea",
+        "mp": 3,
+        "pts": 3,
+        "gf": 2,
+        "ga": 3,
+        "gd": -1,
+        "qualified": false
+      },
+      {
+        "team": "Czech Republic",
+        "mp": 3,
+        "pts": 1,
+        "gf": 2,
+        "ga": 6,
+        "gd": -4,
+        "qualified": false
+      }
+    ],
+    "B": [
+      {
+        "team": "Switzerland",
+        "mp": 3,
+        "pts": 7,
+        "gf": 7,
+        "ga": 3,
+        "gd": 4,
+        "qualified": true
+      },
+      {
+        "team": "Canada",
+        "mp": 3,
+        "pts": 4,
+        "gf": 8,
+        "ga": 3,
+        "gd": 5,
+        "qualified": true
+      },
+      {
+        "team": "Bosnia and Herzegovina",
+        "mp": 3,
+        "pts": 4,
+        "gf": 5,
+        "ga": 6,
+        "gd": -1,
+        "qualified": true
+      },
+      {
+        "team": "Qatar",
+        "mp": 3,
+        "pts": 1,
+        "gf": 2,
+        "ga": 10,
+        "gd": -8,
+        "qualified": false
+      }
+    ],
+    "C": [
+      {
+        "team": "Brazil",
+        "mp": 3,
+        "pts": 7,
+        "gf": 7,
+        "ga": 1,
+        "gd": 6,
+        "qualified": true
+      },
+      {
+        "team": "Morocco",
+        "mp": 3,
+        "pts": 7,
+        "gf": 6,
+        "ga": 3,
+        "gd": 3,
+        "qualified": true
+      },
+      {
+        "team": "Scotland",
+        "mp": 3,
+        "pts": 3,
+        "gf": 1,
+        "ga": 4,
+        "gd": -3,
+        "qualified": false
+      },
+      {
+        "team": "Haiti",
+        "mp": 3,
+        "pts": 0,
+        "gf": 2,
+        "ga": 8,
+        "gd": -6,
+        "qualified": false
+      }
+    ],
+    "D": [
+      {
+        "team": "United States",
+        "mp": 3,
+        "pts": 6,
+        "gf": 8,
+        "ga": 4,
+        "gd": 4,
+        "qualified": true
+      },
+      {
+        "team": "Australia",
+        "mp": 3,
+        "pts": 4,
+        "gf": 2,
+        "ga": 2,
+        "gd": 0,
+        "qualified": true
+      },
+      {
+        "team": "Paraguay",
+        "mp": 3,
+        "pts": 4,
+        "gf": 2,
+        "ga": 4,
+        "gd": -2,
+        "qualified": true
+      },
+      {
+        "team": "Turkey",
+        "mp": 3,
+        "pts": 3,
+        "gf": 3,
+        "ga": 5,
+        "gd": -2,
+        "qualified": false
+      }
+    ],
+    "E": [
+      {
+        "team": "Germany",
+        "mp": 3,
+        "pts": 6,
+        "gf": 10,
+        "ga": 4,
+        "gd": 6,
+        "qualified": true
+      },
+      {
+        "team": "Ivory Coast",
+        "mp": 3,
+        "pts": 6,
+        "gf": 4,
+        "ga": 2,
+        "gd": 2,
+        "qualified": true
+      },
+      {
+        "team": "Ecuador",
+        "mp": 3,
+        "pts": 4,
+        "gf": 2,
+        "ga": 2,
+        "gd": 0,
+        "qualified": true
+      },
+      {
+        "team": "Curaçao",
+        "mp": 3,
+        "pts": 1,
+        "gf": 1,
+        "ga": 9,
+        "gd": -8,
+        "qualified": false
+      }
+    ],
+    "F": [
+      {
+        "team": "Netherlands",
+        "mp": 3,
+        "pts": 7,
+        "gf": 10,
+        "ga": 4,
+        "gd": 6,
+        "qualified": true
+      },
+      {
+        "team": "Japan",
+        "mp": 3,
+        "pts": 5,
+        "gf": 7,
+        "ga": 3,
+        "gd": 4,
+        "qualified": true
+      },
+      {
+        "team": "Sweden",
+        "mp": 3,
+        "pts": 4,
+        "gf": 7,
+        "ga": 7,
+        "gd": 0,
+        "qualified": true
+      },
+      {
+        "team": "Tunisia",
+        "mp": 3,
+        "pts": 0,
+        "gf": 2,
+        "ga": 12,
+        "gd": -10,
+        "qualified": false
+      }
+    ],
+    "G": [
+      {
+        "team": "Belgium",
+        "mp": 3,
+        "pts": 5,
+        "gf": 6,
+        "ga": 2,
+        "gd": 4,
+        "qualified": true
+      },
+      {
+        "team": "Egypt",
+        "mp": 3,
+        "pts": 5,
+        "gf": 5,
+        "ga": 3,
+        "gd": 2,
+        "qualified": true
+      },
+      {
+        "team": "Iran",
+        "mp": 3,
+        "pts": 3,
+        "gf": 3,
+        "ga": 3,
+        "gd": 0,
+        "qualified": false
+      },
+      {
+        "team": "New Zealand",
+        "mp": 3,
+        "pts": 1,
+        "gf": 4,
+        "ga": 10,
+        "gd": -6,
+        "qualified": false
+      }
+    ],
+    "H": [
+      {
+        "team": "Spain",
+        "mp": 3,
+        "pts": 7,
+        "gf": 5,
+        "ga": 0,
+        "gd": 5,
+        "qualified": true
+      },
+      {
+        "team": "Cape Verde",
+        "mp": 3,
+        "pts": 3,
+        "gf": 2,
+        "ga": 2,
+        "gd": 0,
+        "qualified": true
+      },
+      {
+        "team": "Uruguay",
+        "mp": 3,
+        "pts": 2,
+        "gf": 3,
+        "ga": 4,
+        "gd": -1,
+        "qualified": false
+      },
+      {
+        "team": "Saudi Arabia",
+        "mp": 3,
+        "pts": 2,
+        "gf": 1,
+        "ga": 5,
+        "gd": -4,
+        "qualified": false
+      }
+    ],
+    "I": [
+      {
+        "team": "France",
+        "mp": 3,
+        "pts": 9,
+        "gf": 10,
+        "ga": 2,
+        "gd": 8,
+        "qualified": true
+      },
+      {
+        "team": "Norway",
+        "mp": 3,
+        "pts": 6,
+        "gf": 8,
+        "ga": 7,
+        "gd": 1,
+        "qualified": true
+      },
+      {
+        "team": "Senegal",
+        "mp": 3,
+        "pts": 3,
+        "gf": 8,
+        "ga": 6,
+        "gd": 2,
+        "qualified": true
+      },
+      {
+        "team": "Iraq",
+        "mp": 3,
+        "pts": 0,
+        "gf": 1,
+        "ga": 12,
+        "gd": -11,
+        "qualified": false
+      }
+    ],
+    "J": [
+      {
+        "team": "Argentina",
+        "mp": 3,
+        "pts": 9,
+        "gf": 8,
+        "ga": 1,
+        "gd": 7,
+        "qualified": true
+      },
+      {
+        "team": "Austria",
+        "mp": 3,
+        "pts": 4,
+        "gf": 6,
+        "ga": 6,
+        "gd": 0,
+        "qualified": true
+      },
+      {
+        "team": "Algeria",
+        "mp": 3,
+        "pts": 4,
+        "gf": 5,
+        "ga": 7,
+        "gd": -2,
+        "qualified": true
+      },
+      {
+        "team": "Jordan",
+        "mp": 3,
+        "pts": 0,
+        "gf": 3,
+        "ga": 8,
+        "gd": -5,
+        "qualified": false
+      }
+    ],
+    "K": [
+      {
+        "team": "Colombia",
+        "mp": 3,
+        "pts": 7,
+        "gf": 4,
+        "ga": 1,
+        "gd": 3,
+        "qualified": true
+      },
+      {
+        "team": "Portugal",
+        "mp": 3,
+        "pts": 5,
+        "gf": 6,
+        "ga": 1,
+        "gd": 5,
+        "qualified": true
+      },
+      {
+        "team": "DR Congo",
+        "mp": 3,
+        "pts": 4,
+        "gf": 4,
+        "ga": 3,
+        "gd": 1,
+        "qualified": true
+      },
+      {
+        "team": "Uzbekistan",
+        "mp": 3,
+        "pts": 0,
+        "gf": 2,
+        "ga": 11,
+        "gd": -9,
+        "qualified": false
+      }
+    ],
+    "L": [
+      {
+        "team": "England",
+        "mp": 3,
+        "pts": 7,
+        "gf": 6,
+        "ga": 2,
+        "gd": 4,
+        "qualified": true
+      },
+      {
+        "team": "Croatia",
+        "mp": 3,
+        "pts": 6,
+        "gf": 5,
+        "ga": 5,
+        "gd": 0,
+        "qualified": true
+      },
+      {
+        "team": "Ghana",
+        "mp": 3,
+        "pts": 4,
+        "gf": 2,
+        "ga": 2,
+        "gd": 0,
+        "qualified": true
+      },
+      {
+        "team": "Panama",
+        "mp": 3,
+        "pts": 0,
+        "gf": 0,
+        "ga": 4,
+        "gd": -4,
+        "qualified": false
+      }
+    ]
+  },
+  "group_matches": [
+    {
+      "date": "2026-06-11",
+      "home": "Mexico",
+      "away": "South Africa",
+      "score": [
+        2,
+        0
+      ],
+      "group": "A"
+    },
+    {
+      "date": "2026-06-11",
+      "home": "South Korea",
+      "away": "Czech Republic",
+      "score": [
+        2,
+        1
+      ],
+      "group": "A"
+    },
+    {
+      "date": "2026-06-12",
+      "home": "Canada",
+      "away": "Bosnia and Herzegovina",
+      "score": [
+        1,
+        1
+      ],
+      "group": "B"
+    },
+    {
+      "date": "2026-06-12",
+      "home": "United States",
+      "away": "Paraguay",
+      "score": [
+        4,
+        1
+      ],
+      "group": "D"
+    },
+    {
+      "date": "2026-06-13",
+      "home": "Qatar",
+      "away": "Switzerland",
+      "score": [
+        1,
+        1
+      ],
+      "group": "B"
+    },
+    {
+      "date": "2026-06-13",
+      "home": "Brazil",
+      "away": "Morocco",
+      "score": [
+        1,
+        1
+      ],
+      "group": "C"
+    },
+    {
+      "date": "2026-06-13",
+      "home": "Haiti",
+      "away": "Scotland",
+      "score": [
+        0,
+        1
+      ],
+      "group": "C"
+    },
+    {
+      "date": "2026-06-13",
+      "home": "Australia",
+      "away": "Turkey",
+      "score": [
+        2,
+        0
+      ],
+      "group": "D"
+    },
+    {
+      "date": "2026-06-14",
+      "home": "Germany",
+      "away": "Curaçao",
+      "score": [
+        7,
+        1
+      ],
+      "group": "E"
+    },
+    {
+      "date": "2026-06-14",
+      "home": "Ivory Coast",
+      "away": "Ecuador",
+      "score": [
+        1,
+        0
+      ],
+      "group": "E"
+    },
+    {
+      "date": "2026-06-14",
+      "home": "Netherlands",
+      "away": "Japan",
+      "score": [
+        2,
+        2
+      ],
+      "group": "F"
+    },
+    {
+      "date": "2026-06-14",
+      "home": "Sweden",
+      "away": "Tunisia",
+      "score": [
+        5,
+        1
+      ],
+      "group": "F"
+    },
+    {
+      "date": "2026-06-15",
+      "home": "Belgium",
+      "away": "Egypt",
+      "score": [
+        1,
+        1
+      ],
+      "group": "G"
+    },
+    {
+      "date": "2026-06-15",
+      "home": "Iran",
+      "away": "New Zealand",
+      "score": [
+        2,
+        2
+      ],
+      "group": "G"
+    },
+    {
+      "date": "2026-06-15",
+      "home": "Spain",
+      "away": "Cape Verde",
+      "score": [
+        0,
+        0
+      ],
+      "group": "H"
+    },
+    {
+      "date": "2026-06-15",
+      "home": "Saudi Arabia",
+      "away": "Uruguay",
+      "score": [
+        1,
+        1
+      ],
+      "group": "H"
+    },
+    {
+      "date": "2026-06-16",
+      "home": "France",
+      "away": "Senegal",
+      "score": [
+        3,
+        1
+      ],
+      "group": "I"
+    },
+    {
+      "date": "2026-06-16",
+      "home": "Iraq",
+      "away": "Norway",
+      "score": [
+        1,
+        4
+      ],
+      "group": "I"
+    },
+    {
+      "date": "2026-06-16",
+      "home": "Argentina",
+      "away": "Algeria",
+      "score": [
+        3,
+        0
+      ],
+      "group": "J"
+    },
+    {
+      "date": "2026-06-16",
+      "home": "Austria",
+      "away": "Jordan",
+      "score": [
+        3,
+        1
+      ],
+      "group": "J"
+    },
+    {
+      "date": "2026-06-17",
+      "home": "Portugal",
+      "away": "DR Congo",
+      "score": [
+        1,
+        1
+      ],
+      "group": "K"
+    },
+    {
+      "date": "2026-06-17",
+      "home": "Uzbekistan",
+      "away": "Colombia",
+      "score": [
+        1,
+        3
+      ],
+      "group": "K"
+    },
+    {
+      "date": "2026-06-17",
+      "home": "England",
+      "away": "Croatia",
+      "score": [
+        4,
+        2
+      ],
+      "group": "L"
+    },
+    {
+      "date": "2026-06-17",
+      "home": "Ghana",
+      "away": "Panama",
+      "score": [
+        1,
+        0
+      ],
+      "group": "L"
+    },
+    {
+      "date": "2026-06-18",
+      "home": "Czech Republic",
+      "away": "South Africa",
+      "score": [
+        1,
+        1
+      ],
+      "group": "A"
+    },
+    {
+      "date": "2026-06-18",
+      "home": "Mexico",
+      "away": "South Korea",
+      "score": [
+        1,
+        0
+      ],
+      "group": "A"
+    },
+    {
+      "date": "2026-06-18",
+      "home": "Switzerland",
+      "away": "Bosnia and Herzegovina",
+      "score": [
+        4,
+        1
+      ],
+      "group": "B"
+    },
+    {
+      "date": "2026-06-18",
+      "home": "Canada",
+      "away": "Qatar",
+      "score": [
+        6,
+        0
+      ],
+      "group": "B"
+    },
+    {
+      "date": "2026-06-19",
+      "home": "Scotland",
+      "away": "Morocco",
+      "score": [
+        0,
+        1
+      ],
+      "group": "C"
+    },
+    {
+      "date": "2026-06-19",
+      "home": "Brazil",
+      "away": "Haiti",
+      "score": [
+        3,
+        0
+      ],
+      "group": "C"
+    },
+    {
+      "date": "2026-06-19",
+      "home": "United States",
+      "away": "Australia",
+      "score": [
+        2,
+        0
+      ],
+      "group": "D"
+    },
+    {
+      "date": "2026-06-19",
+      "home": "Turkey",
+      "away": "Paraguay",
+      "score": [
+        0,
+        1
+      ],
+      "group": "D"
+    },
+    {
+      "date": "2026-06-20",
+      "home": "Germany",
+      "away": "Ivory Coast",
+      "score": [
+        2,
+        1
+      ],
+      "group": "E"
+    },
+    {
+      "date": "2026-06-20",
+      "home": "Ecuador",
+      "away": "Curaçao",
+      "score": [
+        0,
+        0
+      ],
+      "group": "E"
+    },
+    {
+      "date": "2026-06-20",
+      "home": "Netherlands",
+      "away": "Sweden",
+      "score": [
+        5,
+        1
+      ],
+      "group": "F"
+    },
+    {
+      "date": "2026-06-20",
+      "home": "Tunisia",
+      "away": "Japan",
+      "score": [
+        0,
+        4
+      ],
+      "group": "F"
+    },
+    {
+      "date": "2026-06-21",
+      "home": "Belgium",
+      "away": "Iran",
+      "score": [
+        0,
+        0
+      ],
+      "group": "G"
+    },
+    {
+      "date": "2026-06-21",
+      "home": "New Zealand",
+      "away": "Egypt",
+      "score": [
+        1,
+        3
+      ],
+      "group": "G"
+    },
+    {
+      "date": "2026-06-21",
+      "home": "Spain",
+      "away": "Saudi Arabia",
+      "score": [
+        4,
+        0
+      ],
+      "group": "H"
+    },
+    {
+      "date": "2026-06-21",
+      "home": "Uruguay",
+      "away": "Cape Verde",
+      "score": [
+        2,
+        2
+      ],
+      "group": "H"
+    },
+    {
+      "date": "2026-06-22",
+      "home": "France",
+      "away": "Iraq",
+      "score": [
+        3,
+        0
+      ],
+      "group": "I"
+    },
+    {
+      "date": "2026-06-22",
+      "home": "Norway",
+      "away": "Senegal",
+      "score": [
+        3,
+        2
+      ],
+      "group": "I"
+    },
+    {
+      "date": "2026-06-22",
+      "home": "Argentina",
+      "away": "Austria",
+      "score": [
+        2,
+        0
+      ],
+      "group": "J"
+    },
+    {
+      "date": "2026-06-22",
+      "home": "Jordan",
+      "away": "Algeria",
+      "score": [
+        1,
+        2
+      ],
+      "group": "J"
+    },
+    {
+      "date": "2026-06-23",
+      "home": "Portugal",
+      "away": "Uzbekistan",
+      "score": [
+        5,
+        0
+      ],
+      "group": "K"
+    },
+    {
+      "date": "2026-06-23",
+      "home": "Colombia",
+      "away": "DR Congo",
+      "score": [
+        1,
+        0
+      ],
+      "group": "K"
+    },
+    {
+      "date": "2026-06-23",
+      "home": "England",
+      "away": "Ghana",
+      "score": [
+        0,
+        0
+      ],
+      "group": "L"
+    },
+    {
+      "date": "2026-06-23",
+      "home": "Panama",
+      "away": "Croatia",
+      "score": [
+        0,
+        1
+      ],
+      "group": "L"
+    },
+    {
+      "date": "2026-06-24",
+      "home": "Mexico",
+      "away": "Czech Republic",
+      "score": [
+        3,
+        0
+      ],
+      "group": "A"
+    },
+    {
+      "date": "2026-06-24",
+      "home": "South Africa",
+      "away": "South Korea",
+      "score": [
+        1,
+        0
+      ],
+      "group": "A"
+    },
+    {
+      "date": "2026-06-24",
+      "home": "Canada",
+      "away": "Switzerland",
+      "score": [
+        1,
+        2
+      ],
+      "group": "B"
+    },
+    {
+      "date": "2026-06-24",
+      "home": "Bosnia and Herzegovina",
+      "away": "Qatar",
+      "score": [
+        3,
+        1
+      ],
+      "group": "B"
+    },
+    {
+      "date": "2026-06-24",
+      "home": "Scotland",
+      "away": "Brazil",
+      "score": [
+        0,
+        3
+      ],
+      "group": "C"
+    },
+    {
+      "date": "2026-06-24",
+      "home": "Morocco",
+      "away": "Haiti",
+      "score": [
+        4,
+        2
+      ],
+      "group": "C"
+    },
+    {
+      "date": "2026-06-25",
+      "home": "United States",
+      "away": "Turkey",
+      "score": [
+        2,
+        3
+      ],
+      "group": "D"
+    },
+    {
+      "date": "2026-06-25",
+      "home": "Paraguay",
+      "away": "Australia",
+      "score": [
+        0,
+        0
+      ],
+      "group": "D"
+    },
+    {
+      "date": "2026-06-25",
+      "home": "Curaçao",
+      "away": "Ivory Coast",
+      "score": [
+        0,
+        2
+      ],
+      "group": "E"
+    },
+    {
+      "date": "2026-06-25",
+      "home": "Ecuador",
+      "away": "Germany",
+      "score": [
+        2,
+        1
+      ],
+      "group": "E"
+    },
+    {
+      "date": "2026-06-25",
+      "home": "Japan",
+      "away": "Sweden",
+      "score": [
+        1,
+        1
+      ],
+      "group": "F"
+    },
+    {
+      "date": "2026-06-25",
+      "home": "Tunisia",
+      "away": "Netherlands",
+      "score": [
+        1,
+        3
+      ],
+      "group": "F"
+    },
+    {
+      "date": "2026-06-26",
+      "home": "Egypt",
+      "away": "Iran",
+      "score": [
+        1,
+        1
+      ],
+      "group": "G"
+    },
+    {
+      "date": "2026-06-26",
+      "home": "New Zealand",
+      "away": "Belgium",
+      "score": [
+        1,
+        5
+      ],
+      "group": "G"
+    },
+    {
+      "date": "2026-06-26",
+      "home": "Cape Verde",
+      "away": "Saudi Arabia",
+      "score": [
+        0,
+        0
+      ],
+      "group": "H"
+    },
+    {
+      "date": "2026-06-26",
+      "home": "Uruguay",
+      "away": "Spain",
+      "score": [
+        0,
+        1
+      ],
+      "group": "H"
+    },
+    {
+      "date": "2026-06-26",
+      "home": "Norway",
+      "away": "France",
+      "score": [
+        1,
+        4
+      ],
+      "group": "I"
+    },
+    {
+      "date": "2026-06-26",
+      "home": "Senegal",
+      "away": "Iraq",
+      "score": [
+        5,
+        0
+      ],
+      "group": "I"
+    },
+    {
+      "date": "2026-06-27",
+      "home": "Algeria",
+      "away": "Austria",
+      "score": [
+        3,
+        3
+      ],
+      "group": "J"
+    },
+    {
+      "date": "2026-06-27",
+      "home": "Jordan",
+      "away": "Argentina",
+      "score": [
+        1,
+        3
+      ],
+      "group": "J"
+    },
+    {
+      "date": "2026-06-27",
+      "home": "Colombia",
+      "away": "Portugal",
+      "score": [
+        0,
+        0
+      ],
+      "group": "K"
+    },
+    {
+      "date": "2026-06-27",
+      "home": "DR Congo",
+      "away": "Uzbekistan",
+      "score": [
+        3,
+        1
+      ],
+      "group": "K"
+    },
+    {
+      "date": "2026-06-27",
+      "home": "Panama",
+      "away": "England",
+      "score": [
+        0,
+        2
+      ],
+      "group": "L"
+    },
+    {
+      "date": "2026-06-27",
+      "home": "Croatia",
+      "away": "Ghana",
+      "score": [
+        2,
+        1
+      ],
+      "group": "L"
+    }
   ],
-  "selected_model": "LogisticRegression",
-  "selection_rule": "lowest log-loss on 2026 WC group-stage holdout",
-  "features": [
-   "elo_diff",
-   "perf_vs_exp_diff",
-   "perf_vs_TOP_diff",
-   "gf_diff",
-   "ga_diff",
-   "opp_strength_diff",
-   "rest_diff",
-   "xG90_diff",
-   "xGA90_diff"
+  "bracket": {
+    "r32": [
+      {
+        "id": 74,
+        "date": "Jun 29",
+        "home": "Germany",
+        "away": "Paraguay",
+        "status": "PENS",
+        "score": [
+          1,
+          1
+        ],
+        "winner": "Paraguay",
+        "pens": [
+          3,
+          4
+        ]
+      },
+      {
+        "id": 77,
+        "date": "Jun 30",
+        "home": "France",
+        "away": "Sweden",
+        "status": "FT",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "France"
+      },
+      {
+        "id": 73,
+        "date": "Jun 28",
+        "home": "South Africa",
+        "away": "Canada",
+        "status": "FT",
+        "score": [
+          0,
+          1
+        ],
+        "winner": "Canada"
+      },
+      {
+        "id": 75,
+        "date": "Jun 29",
+        "home": "Netherlands",
+        "away": "Morocco",
+        "status": "PENS",
+        "score": [
+          1,
+          1
+        ],
+        "winner": "Morocco",
+        "pens": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": 83,
+        "date": "Jul 2",
+        "home": "Portugal",
+        "away": "Croatia",
+        "status": "FT",
+        "score": [
+          2,
+          1
+        ],
+        "winner": "Portugal"
+      },
+      {
+        "id": 84,
+        "date": "Jul 2",
+        "home": "Spain",
+        "away": "Austria",
+        "status": "FT",
+        "score": [
+          3,
+          0
+        ],
+        "winner": "Spain"
+      },
+      {
+        "id": 81,
+        "date": "Jul 1",
+        "home": "United States",
+        "away": "Bosnia and Herzegovina",
+        "status": "FT",
+        "score": [
+          2,
+          0
+        ],
+        "winner": "United States"
+      },
+      {
+        "id": 82,
+        "date": "Jul 1",
+        "home": "Belgium",
+        "away": "Senegal",
+        "status": "AET",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "Belgium"
+      },
+      {
+        "id": 76,
+        "date": "Jun 29",
+        "home": "Brazil",
+        "away": "Japan",
+        "status": "FT",
+        "score": [
+          2,
+          1
+        ],
+        "winner": "Brazil"
+      },
+      {
+        "id": 78,
+        "date": "Jun 30",
+        "home": "Ivory Coast",
+        "away": "Norway",
+        "status": "FT",
+        "score": [
+          1,
+          2
+        ],
+        "winner": "Norway"
+      },
+      {
+        "id": 79,
+        "date": "Jun 30",
+        "home": "Mexico",
+        "away": "Ecuador",
+        "status": "FT",
+        "score": [
+          2,
+          0
+        ],
+        "winner": "Mexico"
+      },
+      {
+        "id": 80,
+        "date": "Jul 1",
+        "home": "England",
+        "away": "DR Congo",
+        "status": "FT",
+        "score": [
+          2,
+          1
+        ],
+        "winner": "England"
+      },
+      {
+        "id": 86,
+        "date": "Jul 3",
+        "home": "Argentina",
+        "away": "Cape Verde",
+        "status": "AET",
+        "score": [
+          3,
+          2
+        ],
+        "winner": "Argentina"
+      },
+      {
+        "id": 88,
+        "date": "Jul 3",
+        "home": "Australia",
+        "away": "Egypt",
+        "status": "PENS",
+        "score": [
+          1,
+          1
+        ],
+        "winner": "Egypt",
+        "pens": [
+          2,
+          4
+        ]
+      },
+      {
+        "id": 85,
+        "date": "Jul 2",
+        "home": "Switzerland",
+        "away": "Algeria",
+        "status": "FT",
+        "score": [
+          2,
+          0
+        ],
+        "winner": "Switzerland"
+      },
+      {
+        "id": 87,
+        "date": "Jul 3",
+        "home": "Colombia",
+        "away": "Ghana",
+        "status": "FT",
+        "score": [
+          1,
+          0
+        ],
+        "winner": "Colombia"
+      }
+    ],
+    "r16": [
+      {
+        "id": 89,
+        "date": "Jul 4",
+        "home": "Paraguay",
+        "away": "France",
+        "score": [
+          0,
+          1
+        ],
+        "status": "FT",
+        "winner": "France"
+      },
+      {
+        "id": 90,
+        "date": "Jul 4",
+        "home": "Canada",
+        "away": "Morocco",
+        "score": [
+          0,
+          3
+        ],
+        "status": "FT",
+        "winner": "Morocco"
+      },
+      {
+        "id": 93,
+        "date": "Jul 6",
+        "home": "Portugal",
+        "away": "Spain",
+        "score": [
+          0,
+          1
+        ],
+        "status": "FT",
+        "winner": "Spain"
+      },
+      {
+        "id": 94,
+        "date": "Jul 6",
+        "home": "United States",
+        "away": "Belgium",
+        "score": [
+          1,
+          4
+        ],
+        "status": "FT",
+        "winner": "Belgium"
+      },
+      {
+        "id": 91,
+        "date": "Jul 5",
+        "home": "Brazil",
+        "away": "Norway",
+        "score": [
+          1,
+          2
+        ],
+        "status": "FT",
+        "winner": "Norway"
+      },
+      {
+        "id": 92,
+        "date": "Jul 5",
+        "home": "Mexico",
+        "away": "England",
+        "score": [
+          2,
+          3
+        ],
+        "status": "FT",
+        "winner": "England"
+      },
+      {
+        "id": 95,
+        "date": "Jul 7",
+        "home": "Argentina",
+        "away": "Egypt",
+        "score": [
+          3,
+          2
+        ],
+        "status": "FT",
+        "winner": "Argentina"
+      },
+      {
+        "id": 96,
+        "date": "Jul 7",
+        "home": "Switzerland",
+        "away": "Colombia",
+        "score": [
+          0,
+          0
+        ],
+        "status": "PENS",
+        "winner": "Switzerland",
+        "pens": [
+          4,
+          3
+        ]
+      }
+    ],
+    "qf": [
+      {
+        "id": 97,
+        "date": "Jul 9",
+        "home": "France",
+        "away": "Morocco",
+        "score": [
+          2,
+          0
+        ],
+        "status": "FT",
+        "winner": "France"
+      },
+      {
+        "id": 98,
+        "date": "Jul 10",
+        "home": "Spain",
+        "away": "Belgium",
+        "score": [
+          2,
+          1
+        ],
+        "status": "FT",
+        "winner": "Spain"
+      },
+      {
+        "id": 99,
+        "date": "Jul 11",
+        "home": "Norway",
+        "away": "England",
+        "score": [
+          1,
+          2
+        ],
+        "status": "AET",
+        "winner": "England"
+      },
+      {
+        "id": 100,
+        "date": "Jul 11",
+        "home": "Argentina",
+        "away": "Switzerland",
+        "score": [
+          3,
+          1
+        ],
+        "status": "AET",
+        "winner": "Argentina"
+      }
+    ],
+    "sf": [
+      {
+        "id": 101,
+        "date": "Jul 14",
+        "home": "France",
+        "away": "Spain",
+        "score": [
+          0,
+          2
+        ],
+        "status": "FT",
+        "winner": "Spain"
+      },
+      {
+        "id": 102,
+        "date": "Jul 15",
+        "home": "England",
+        "away": "Argentina",
+        "score": [
+          1,
+          2
+        ],
+        "status": "FT",
+        "winner": "Argentina"
+      }
+    ],
+    "final": {
+      "id": 104,
+      "date": "Jul 19",
+      "home": "Spain",
+      "away": "Argentina",
+      "score": [
+        1,
+        0
+      ],
+      "status": "AET",
+      "winner": "Spain"
+    },
+    "bronze": {
+      "id": 103,
+      "date": "Jul 18",
+      "home": "France",
+      "away": "England",
+      "score": [
+        4,
+        6
+      ],
+      "status": "FT",
+      "winner": "England"
+    }
+  },
+  "champion": "Spain",
+  "historical_forecasts": [
+    {
+      "generated_at": "2026-07-03T22:37:22.407348+00:00",
+      "commit": "27b2f200541c50b2d5e5e91819a1c9c8230610c5",
+      "label": "July 3 archived model output",
+      "champion_probs": {
+        "Spain": 24.5,
+        "Brazil": 16.6,
+        "France": 14.7,
+        "Argentina": 10.2,
+        "Colombia": 5.4,
+        "Mexico": 4.7,
+        "Portugal": 4.1,
+        "England": 4.1,
+        "Morocco": 4.0,
+        "Germany": 2.4,
+        "Japan": 1.7,
+        "Netherlands": 1.5,
+        "Belgium": 1.2,
+        "Norway": 1.1,
+        "Canada": 0.7,
+        "United States": 0.7,
+        "Switzerland": 0.6,
+        "Ivory Coast": 0.5,
+        "Egypt": 0.5,
+        "Algeria": 0.3,
+        "Australia": 0.3,
+        "Ecuador": 0.2,
+        "Senegal": 0.1,
+        "Croatia": 0.0,
+        "Austria": 0.0,
+        "Paraguay": 0.0
+      }
+    },
+    {
+      "generated_at": "2026-07-19T18:56:01.836511+00:00",
+      "commit": "8099fe2765caa21783b8c09f9605831930fc23b3",
+      "label": "July 19 archived model output (before final kickoff)",
+      "champion_probs": {
+        "Argentina": 36.8,
+        "Spain": 27.3,
+        "France": 13.0,
+        "England": 7.7,
+        "Morocco": 4.7,
+        "Brazil": 3.9,
+        "Belgium": 1.9,
+        "Colombia": 1.4,
+        "Portugal": 1.2,
+        "Mexico": 1.0,
+        "Norway": 0.7,
+        "Switzerland": 0.3,
+        "Egypt": 0.1,
+        "United States": 0.0
+      },
+      "final_forecast": {
+        "home": "Spain",
+        "away": "Argentina",
+        "pHome": 48.6,
+        "pAway": 51.4,
+        "predicted": "Argentina",
+        "detail": {
+          "xgHome": 1.16,
+          "xgAway": 1.32,
+          "topScorelines": [
+            {
+              "h": 1,
+              "a": 1,
+              "p": 12.8
+            },
+            {
+              "h": 0,
+              "a": 1,
+              "p": 11.1
+            },
+            {
+              "h": 1,
+              "a": 0,
+              "p": 9.7
+            },
+            {
+              "h": 1,
+              "a": 2,
+              "p": 8.5
+            },
+            {
+              "h": 0,
+              "a": 0,
+              "p": 8.4
+            },
+            {
+              "h": 2,
+              "a": 1,
+              "p": 7.4
+            }
+          ],
+          "over25": 45.0,
+          "btts": 50.2,
+          "scorersHome": [
+            {
+              "player": "Mikel Oyarzabal",
+              "pScore": 38.3
+            },
+            {
+              "player": "Mikel Merino",
+              "pScore": 17.6
+            },
+            {
+              "player": "Pedro Porro",
+              "pScore": 17.6
+            },
+            {
+              "player": "Fabián Ruiz Peña",
+              "pScore": 9.2
+            },
+            {
+              "player": "Lamine Yamal",
+              "pScore": 9.2
+            },
+            {
+              "player": "Álex Baena",
+              "pScore": 9.2
+            }
+          ],
+          "scorersAway": [
+            {
+              "player": "Lionel Messi",
+              "pScore": 48.2
+            },
+            {
+              "player": "Lautaro Martínez",
+              "pScore": 21.9
+            },
+            {
+              "player": "Enzo Fernández",
+              "pScore": 15.2
+            },
+            {
+              "player": "Alexis Mac Allister",
+              "pScore": 7.9
+            },
+            {
+              "player": "Cristian Romero",
+              "pScore": 7.9
+            },
+            {
+              "player": "Giovani Lo Celso",
+              "pScore": 7.9
+            }
+          ],
+          "eloHome": 2155,
+          "eloAway": 2167
+        }
+      }
+    }
   ],
-  "train_window": "2016-01-01 \u2192 2026-06-01",
-  "player_adjustment": "applied to 12 teams; scorer data for 46 teams",
-  "football_data_org": "filled 96 finished matches",
-  "statsbomb_xg": "loaded"
- },
- "standings": {
-  "A": [
-   {
-    "team": "Mexico",
-    "mp": 5,
-    "pts": 15,
-    "gf": 10,
-    "ga": 0,
-    "gd": 10,
-    "elo": 1857
-   },
-   {
-    "team": "South Africa",
-    "mp": 4,
-    "pts": 7,
-    "gf": 3,
-    "ga": 3,
-    "gd": 0,
-    "elo": 1703
-   },
-   {
-    "team": "South Korea",
-    "mp": 6,
-    "pts": 6,
-    "gf": 4,
-    "ga": 6,
-    "gd": -2,
-    "elo": 1729
-   },
-   {
-    "team": "Czech Republic",
-    "mp": 5,
-    "pts": 1,
-    "gf": 3,
-    "ga": 11,
-    "gd": -8,
-    "elo": 1569
-   }
-  ],
-  "B": [
-   {
-    "team": "Switzerland",
-    "mp": 4,
-    "pts": 10,
-    "gf": 9,
-    "ga": 4,
-    "gd": 5,
-    "elo": 1921
-   },
-   {
-    "team": "Canada",
-    "mp": 4,
-    "pts": 4,
-    "gf": 9,
-    "ga": 5,
-    "gd": 4,
-    "elo": 1787
-   },
-   {
-    "team": "Bosnia and Herzegovina",
-    "mp": 3,
-    "pts": 4,
-    "gf": 5,
-    "ga": 6,
-    "gd": -1,
-    "elo": 1615
-   },
-   {
-    "team": "Qatar",
-    "mp": 3,
-    "pts": 1,
-    "gf": 2,
-    "ga": 10,
-    "gd": -8,
-    "elo": 1520
-   }
-  ],
-  "C": [
-   {
-    "team": "Brazil",
-    "mp": 4,
-    "pts": 10,
-    "gf": 10,
-    "ga": 1,
-    "gd": 9,
-    "elo": 1945
-   },
-   {
-    "team": "Morocco",
-    "mp": 3,
-    "pts": 7,
-    "gf": 6,
-    "ga": 3,
-    "gd": 3,
-    "elo": 1974
-   },
-   {
-    "team": "Scotland",
-    "mp": 4,
-    "pts": 6,
-    "gf": 2,
-    "ga": 4,
-    "gd": -2,
-    "elo": 1671
-   },
-   {
-    "team": "Haiti",
-    "mp": 5,
-    "pts": 0,
-    "gf": 2,
-    "ga": 12,
-    "gd": -10,
-    "elo": 1612
-   }
-  ],
-  "D": [
-   {
-    "team": "United States",
-    "mp": 5,
-    "pts": 9,
-    "gf": 14,
-    "ga": 8,
-    "gd": 6,
-    "elo": 1800
-   },
-   {
-    "team": "Australia",
-    "mp": 5,
-    "pts": 8,
-    "gf": 4,
-    "ga": 2,
-    "gd": 2,
-    "elo": 1817
-   },
-   {
-    "team": "Paraguay",
-    "mp": 6,
-    "pts": 8,
-    "gf": 4,
-    "ga": 8,
-    "gd": -4,
-    "elo": 1785
-   },
-   {
-    "team": "Turkey",
-    "mp": 6,
-    "pts": 6,
-    "gf": 6,
-    "ga": 10,
-    "gd": -4,
-    "elo": 1666
-   }
-  ],
-  "E": [
-   {
-    "team": "Germany",
-    "mp": 3,
-    "pts": 6,
-    "gf": 10,
-    "ga": 4,
-    "gd": 6,
-    "elo": 1888
-   },
-   {
-    "team": "Ivory Coast",
-    "mp": 3,
-    "pts": 6,
-    "gf": 4,
-    "ga": 2,
-    "gd": 2,
-    "elo": 1797
-   },
-   {
-    "team": "Ecuador",
-    "mp": 4,
-    "pts": 5,
-    "gf": 2,
-    "ga": 2,
-    "gd": 0,
-    "elo": 1770
-   },
-   {
-    "team": "Cura\u00e7ao",
-    "mp": 4,
-    "pts": 2,
-    "gf": 1,
-    "ga": 9,
-    "gd": -8,
-    "elo": 1623
-   }
-  ],
-  "F": [
-   {
-    "team": "Japan",
-    "mp": 4,
-    "pts": 8,
-    "gf": 11,
-    "ga": 3,
-    "gd": 8,
-    "elo": 1892
-   },
-   {
-    "team": "Netherlands",
-    "mp": 3,
-    "pts": 7,
-    "gf": 10,
-    "ga": 4,
-    "gd": 6,
-    "elo": 1867
-   },
-   {
-    "team": "Sweden",
-    "mp": 4,
-    "pts": 7,
-    "gf": 12,
-    "ga": 8,
-    "gd": 4,
-    "elo": 1741
-   },
-   {
-    "team": "Tunisia",
-    "mp": 5,
-    "pts": 0,
-    "gf": 3,
-    "ga": 21,
-    "gd": -18,
-    "elo": 1497
-   }
-  ],
-  "G": [
-   {
-    "team": "Egypt",
-    "mp": 5,
-    "pts": 9,
-    "gf": 9,
-    "ga": 5,
-    "gd": 4,
-    "elo": 1797
-   },
-   {
-    "team": "Belgium",
-    "mp": 4,
-    "pts": 8,
-    "gf": 11,
-    "ga": 3,
-    "gd": 8,
-    "elo": 1951
-   },
-   {
-    "team": "Iran",
-    "mp": 5,
-    "pts": 5,
-    "gf": 6,
-    "ga": 6,
-    "gd": 0,
-    "elo": 1805
-   },
-   {
-    "team": "New Zealand",
-    "mp": 6,
-    "pts": 2,
-    "gf": 8,
-    "ga": 20,
-    "gd": -12,
-    "elo": 1609
-   }
-  ],
-  "H": [
-   {
-    "team": "Spain",
-    "mp": 4,
-    "pts": 10,
-    "gf": 6,
-    "ga": 0,
-    "gd": 6,
-    "elo": 2188
-   },
-   {
-    "team": "Cape Verde",
-    "mp": 3,
-    "pts": 3,
-    "gf": 2,
-    "ga": 2,
-    "gd": 0,
-    "elo": 1586
-   },
-   {
-    "team": "Uruguay",
-    "mp": 4,
-    "pts": 2,
-    "gf": 3,
-    "ga": 5,
-    "gd": -2,
-    "elo": 1794
-   },
-   {
-    "team": "Saudi Arabia",
-    "mp": 3,
-    "pts": 2,
-    "gf": 1,
-    "ga": 5,
-    "gd": -4,
-    "elo": 1714
-   }
-  ],
-  "I": [
-   {
-    "team": "France",
-    "mp": 3,
-    "pts": 9,
-    "gf": 10,
-    "ga": 2,
-    "gd": 8,
-    "elo": 2007
-   },
-   {
-    "team": "Norway",
-    "mp": 4,
-    "pts": 9,
-    "gf": 11,
-    "ga": 9,
-    "gd": 2,
-    "elo": 1885
-   },
-   {
-    "team": "Senegal",
-    "mp": 4,
-    "pts": 3,
-    "gf": 10,
-    "ga": 9,
-    "gd": 1,
-    "elo": 1801
-   },
-   {
-    "team": "Iraq",
-    "mp": 3,
-    "pts": 0,
-    "gf": 1,
-    "ga": 12,
-    "gd": -11,
-    "elo": 1605
-   }
-  ],
-  "J": [
-   {
-    "team": "Argentina",
-    "mp": 4,
-    "pts": 12,
-    "gf": 11,
-    "ga": 1,
-    "gd": 10,
-    "elo": 2116
-   },
-   {
-    "team": "Austria",
-    "mp": 4,
-    "pts": 7,
-    "gf": 9,
-    "ga": 7,
-    "gd": 2,
-    "elo": 1793
-   },
-   {
-    "team": "Algeria",
-    "mp": 5,
-    "pts": 7,
-    "gf": 7,
-    "ga": 11,
-    "gd": -4,
-    "elo": 1706
-   },
-   {
-    "team": "Jordan",
-    "mp": 5,
-    "pts": 0,
-    "gf": 5,
-    "ga": 13,
-    "gd": -8,
-    "elo": 1640
-   }
-  ],
-  "K": [
-   {
-    "team": "Colombia",
-    "mp": 5,
-    "pts": 13,
-    "gf": 8,
-    "ga": 2,
-    "gd": 6,
-    "elo": 1960
-   },
-   {
-    "team": "Portugal",
-    "mp": 3,
-    "pts": 5,
-    "gf": 6,
-    "ga": 1,
-    "gd": 5,
-    "elo": 1925
-   },
-   {
-    "team": "DR Congo",
-    "mp": 4,
-    "pts": 4,
-    "gf": 4,
-    "ga": 4,
-    "gd": 0,
-    "elo": 1727
-   },
-   {
-    "team": "Uzbekistan",
-    "mp": 4,
-    "pts": 0,
-    "gf": 3,
-    "ga": 14,
-    "gd": -11,
-    "elo": 1677
-   }
-  ],
-  "L": [
-   {
-    "team": "England",
-    "mp": 3,
-    "pts": 7,
-    "gf": 6,
-    "ga": 2,
-    "gd": 4,
-    "elo": 2119
-   },
-   {
-    "team": "Croatia",
-    "mp": 3,
-    "pts": 6,
-    "gf": 5,
-    "ga": 5,
-    "gd": 0,
-    "elo": 1783
-   },
-   {
-    "team": "Ghana",
-    "mp": 3,
-    "pts": 4,
-    "gf": 2,
-    "ga": 2,
-    "gd": 0,
-    "elo": 1582
-   },
-   {
-    "team": "Panama",
-    "mp": 3,
-    "pts": 0,
-    "gf": 0,
-    "ga": 4,
-    "gd": -4,
-    "elo": 1706
-   }
-  ]
- },
- "bracket": {
-  "r32": [
-   {
-    "id": 73,
-    "home": "South Africa",
-    "away": "Canada",
-    "score": [
-     0,
-     1
+  "methodology": {
+    "candidates_compared": [
+      {
+        "model": "LogisticRegression",
+        "holdout_matches": 102,
+        "accuracy": 62.7,
+        "log_loss": 0.869,
+        "brier": 0.5161
+      },
+      {
+        "model": "LDA",
+        "holdout_matches": 102,
+        "accuracy": 61.8,
+        "log_loss": 0.8703,
+        "brier": 0.5165
+      },
+      {
+        "model": "RandomForest",
+        "holdout_matches": 102,
+        "accuracy": 57.8,
+        "log_loss": 0.9045,
+        "brier": 0.5329
+      },
+      {
+        "model": "ExtraTrees",
+        "holdout_matches": 102,
+        "accuracy": 62.7,
+        "log_loss": 0.9009,
+        "brier": 0.5282
+      },
+      {
+        "model": "BaggedTrees",
+        "holdout_matches": 102,
+        "accuracy": 56.9,
+        "log_loss": 0.9274,
+        "brier": 0.5489
+      },
+      {
+        "model": "GradientBoosting",
+        "holdout_matches": 102,
+        "accuracy": 60.8,
+        "log_loss": 0.9072,
+        "brier": 0.5347
+      },
+      {
+        "model": "HistGradBoost",
+        "holdout_matches": 102,
+        "accuracy": 57.8,
+        "log_loss": 0.9172,
+        "brier": 0.5383
+      },
+      {
+        "model": "KNN(k=75)",
+        "holdout_matches": 102,
+        "accuracy": 58.8,
+        "log_loss": 0.9222,
+        "brier": 0.5466
+      },
+      {
+        "model": "SVM-RBF",
+        "holdout_matches": 102,
+        "accuracy": 60.8,
+        "log_loss": 0.8978,
+        "brier": 0.5279
+      },
+      {
+        "model": "NeuralNet-MLP",
+        "holdout_matches": 102,
+        "accuracy": 60.8,
+        "log_loss": 0.9183,
+        "brier": 0.544
+      },
+      {
+        "model": "XGBoost",
+        "holdout_matches": 102,
+        "accuracy": 52.0,
+        "log_loss": 0.9925,
+        "brier": 0.5791
+      },
+      {
+        "model": "Ensemble(soft-vote)",
+        "holdout_matches": 102,
+        "accuracy": 60.8,
+        "log_loss": 0.8989,
+        "brier": 0.5301
+      },
+      {
+        "model": "PoissonGoals(ref)",
+        "holdout_matches": 102,
+        "accuracy": 62.7,
+        "log_loss": 0.8643,
+        "brier": 0.5064
+      }
     ],
-    "status": "FT",
-    "date": "Jun 28",
-    "detail": {
-     "xgHome": 1.01,
-     "xgAway": 1.37,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 12.8
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 12.7
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 9.3
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 9.3
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 8.8
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 8.7
-      }
-     ],
-     "over25": 42.5,
-     "btts": 47.4,
-     "scorersHome": [
-      {
-       "player": "Teboho Mokoena",
-       "pScore": 39.6
-      },
-      {
-       "player": "Thapelo Maseko",
-       "pScore": 39.6
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Jonathan David",
-       "pScore": 40.3
-      },
-      {
-       "player": "Cyle Larin",
-       "pScore": 29.1
-      },
-      {
-       "player": "Nathan Saliba",
-       "pScore": 15.8
-      },
-      {
-       "player": "Promise David",
-       "pScore": 15.8
-      },
-      {
-       "player": "Stephen Eust\u00e1quio",
-       "pScore": 15.8
-      }
-     ],
-     "eloHome": 1703,
-     "eloAway": 1787
-    },
-    "winner": "Canada"
-   },
-   {
-    "id": 74,
-    "home": "Germany",
-    "away": "Paraguay",
-    "score": [
-     1,
-     1
+    "selected_model": "LogisticRegression",
+    "selection_rule": "lowest log-loss on 2026 WC group-stage holdout",
+    "features": [
+      "elo_diff",
+      "perf_vs_exp_diff",
+      "perf_vs_TOP_diff",
+      "gf_diff",
+      "ga_diff",
+      "opp_strength_diff",
+      "rest_diff",
+      "xG90_diff",
+      "xGA90_diff"
     ],
-    "pens": [
-     3,
-     4
-    ],
-    "status": "PENS",
-    "date": "Jun 29",
-    "detail": {
-     "xgHome": 1.49,
-     "xgAway": 0.91,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 0,
-       "p": 13.6
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 12.3
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 10.1
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 9.2
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 9.2
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 8.3
-      }
-     ],
-     "over25": 42.8,
-     "btts": 46.1,
-     "scorersHome": [
-      {
-       "player": "Deniz Undav",
-       "pScore": 36.0
-      },
-      {
-       "player": "Kai Havertz",
-       "pScore": 36.0
-      },
-      {
-       "player": "Felix Nmecha",
-       "pScore": 13.8
-      },
-      {
-       "player": "Jamal Musiala",
-       "pScore": 13.8
-      },
-      {
-       "player": "Leroy San\u00e9",
-       "pScore": 13.8
-      },
-      {
-       "player": "Nathaniel Brown",
-       "pScore": 13.8
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Julio Enciso",
-       "pScore": 26.1
-      },
-      {
-       "player": "Mat\u00edas Galarza",
-       "pScore": 26.1
-      },
-      {
-       "player": "Mauricio",
-       "pScore": 26.1
-      }
-     ],
-     "eloHome": 1888,
-     "eloAway": 1785
-    },
-    "winner": "Paraguay"
-   },
-   {
-    "id": 75,
-    "home": "Netherlands",
-    "away": "Morocco",
-    "score": [
-     1,
-     1
-    ],
-    "pens": [
-     2,
-     3
-    ],
-    "status": "PENS",
-    "date": "Jun 29",
-    "detail": {
-     "xgHome": 1.11,
-     "xgAway": 1.68,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 11.5
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 10.4
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.6
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 8.7
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 6.8
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 6.4
-      }
-     ],
-     "over25": 52.6,
-     "btts": 54.4,
-     "scorersHome": [
-      {
-       "player": "Brian Brobbey",
-       "pScore": 28.2
-      },
-      {
-       "player": "Cody Gakpo",
-       "pScore": 28.2
-      },
-      {
-       "player": "Crysencio Summerville",
-       "pScore": 19.8
-      },
-      {
-       "player": "Jan Paul van Hecke",
-       "pScore": 10.5
-      },
-      {
-       "player": "Virgil van Dijk",
-       "pScore": 10.5
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Ismael Saibari",
-       "pScore": 39.6
-      },
-      {
-       "player": "Azzedine Ounahi",
-       "pScore": 28.5
-      },
-      {
-       "player": "Soufiane Rahimi",
-       "pScore": 28.5
-      },
-      {
-       "player": "Achraf Hakimi",
-       "pScore": 15.4
-      },
-      {
-       "player": "Gessime Yassine",
-       "pScore": 15.4
-      },
-      {
-       "player": "Issa Diop",
-       "pScore": 15.4
-      }
-     ],
-     "eloHome": 1867,
-     "eloAway": 1974
-    },
-    "winner": "Morocco"
-   },
-   {
-    "id": 76,
-    "home": "Brazil",
-    "away": "Japan",
-    "score": [
-     2,
-     1
-    ],
-    "status": "FT",
-    "date": "Jun 29",
-    "detail": {
-     "xgHome": 1.62,
-     "xgAway": 1.14,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 11.7
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 10.3
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 9.5
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 8.3
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 7.2
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 6.7
-      }
-     ],
-     "over25": 52.0,
-     "btts": 54.5,
-     "scorersHome": [
-      {
-       "player": "Vinicius J\u00fanior",
-       "pScore": 47.7
-      },
-      {
-       "player": "Matheus Cunha",
-       "pScore": 38.5
-      },
-      {
-       "player": "Casemiro",
-       "pScore": 14.9
-      },
-      {
-       "player": "Gabriel Martinelli",
-       "pScore": 14.9
-      },
-      {
-       "player": "Neymar",
-       "pScore": 14.9
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Ayase Ueda",
-       "pScore": 24.8
-      },
-      {
-       "player": "Daichi Kamada",
-       "pScore": 24.8
-      },
-      {
-       "player": "Daizen Maeda",
-       "pScore": 13.3
-      },
-      {
-       "player": "Junya It\u014d",
-       "pScore": 13.3
-      },
-      {
-       "player": "Kaish\u016b Sano",
-       "pScore": 13.3
-      },
-      {
-       "player": "Keito Nakamura",
-       "pScore": 13.3
-      }
-     ],
-     "eloHome": 1945,
-     "eloAway": 1892
-    },
-    "winner": "Brazil"
-   },
-   {
-    "id": 77,
-    "home": "France",
-    "away": "Sweden",
-    "score": [
-     3,
-     0
-    ],
-    "status": "FT",
-    "date": "Jun 30",
-    "detail": {
-     "xgHome": 2.28,
-     "xgAway": 0.77,
-     "topScorelines": [
-      {
-       "h": 2,
-       "a": 0,
-       "p": 12.5
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 10.9
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 9.6
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 9.5
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 8.4
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 7.3
-      }
-     ],
-     "over25": 58.3,
-     "btts": 48.0,
-     "scorersHome": [
-      {
-       "player": "Kylian Mbapp\u00e9",
-       "pScore": 68.0
-      },
-      {
-       "player": "Ousmane Demb\u00e9l\u00e9",
-       "pScore": 49.5
-      },
-      {
-       "player": "Bradley Barcola",
-       "pScore": 28.9
-      },
-      {
-       "player": "D\u00e9sir\u00e9 Dou\u00e9",
-       "pScore": 10.8
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Anthony Elanga",
-       "pScore": 19.7
-      },
-      {
-       "player": "Yasin Ayari",
-       "pScore": 19.7
-      },
-      {
-       "player": "Alexander Isak",
-       "pScore": 10.4
-      },
-      {
-       "player": "Mattias Svanberg",
-       "pScore": 10.4
-      },
-      {
-       "player": "Viktor Gy\u00f6keres",
-       "pScore": 10.4
-      }
-     ],
-     "eloHome": 2007,
-     "eloAway": 1741
-    },
-    "winner": "France"
-   },
-   {
-    "id": 78,
-    "home": "Ivory Coast",
-    "away": "Norway",
-    "score": [
-     1,
-     2
-    ],
-    "status": "FT",
-    "date": "Jun 30",
-    "detail": {
-     "xgHome": 1.14,
-     "xgAway": 1.39,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 12.6
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 11.1
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 9.1
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 8.8
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 8.0
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 7.7
-      }
-     ],
-     "over25": 46.2,
-     "btts": 50.9,
-     "scorersHome": [
-      {
-       "player": "Amad Diallo",
-       "pScore": 36.5
-      },
-      {
-       "player": "Nicolas P\u00e9p\u00e9",
-       "pScore": 36.5
-      },
-      {
-       "player": "Franck Kessi\u00e9",
-       "pScore": 20.3
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Erling Haaland",
-       "pScore": 55.5
-      },
-      {
-       "player": "Andreas Schjelderup",
-       "pScore": 10.9
-      },
-      {
-       "player": "Antonio Nusa",
-       "pScore": 10.9
-      },
-      {
-       "player": "Leo \u00d8stig\u00e5rd",
-       "pScore": 10.9
-      },
-      {
-       "player": "Marcus Pedersen",
-       "pScore": 10.9
-      },
-      {
-       "player": "Thelo Aasgaard",
-       "pScore": 10.9
-      }
-     ],
-     "eloHome": 1797,
-     "eloAway": 1885
-    },
-    "winner": "Norway"
-   },
-   {
-    "id": 79,
-    "home": "Mexico",
-    "away": "Ecuador",
-    "score": [
-     2,
-     0
-    ],
-    "status": "FT",
-    "date": "Jun 30",
-    "detail": {
-     "xgHome": 1.32,
-     "xgAway": 1.01,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 13.0
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 12.9
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 9.8
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 9.7
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 8.6
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 8.5
-      }
-     ],
-     "over25": 41.2,
-     "btts": 46.5,
-     "scorersHome": [
-      {
-       "player": "Juli\u00e1n Qui\u00f1ones",
-       "pScore": 41.1
-      },
-      {
-       "player": "Ra\u00fal Jim\u00e9nez",
-       "pScore": 32.8
-      },
-      {
-       "player": "Luis Romo",
-       "pScore": 12.4
-      },
-      {
-       "player": "Mateo Ch\u00e1vez",
-       "pScore": 12.4
-      },
-      {
-       "player": "\u00c1lvaro Fidalgo",
-       "pScore": 12.4
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Gonzalo Plata",
-       "pScore": 39.5
-      },
-      {
-       "player": "Nilson Angulo",
-       "pScore": 39.5
-      }
-     ],
-     "eloHome": 1857,
-     "eloAway": 1770
-    },
-    "winner": "Mexico"
-   },
-   {
-    "id": 80,
-    "home": "England",
-    "away": "DR Congo",
-    "score": [
-     2,
-     1
-    ],
-    "status": "FT",
-    "date": "Jul 1",
-    "detail": {
-     "xgHome": 3.02,
-     "xgAway": 0.6,
-     "topScorelines": [
-      {
-       "h": 3,
-       "a": 0,
-       "p": 12.7
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 12.6
-      },
-      {
-       "h": 4,
-       "a": 0,
-       "p": 9.6
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 8.4
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 7.7
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 7.6
-      }
-     ],
-     "over25": 69.0,
-     "btts": 43.0,
-     "scorersHome": [
-      {
-       "player": "Jude Bellingham",
-       "pScore": 67.1
-      },
-      {
-       "player": "Harry Kane",
-       "pScore": 61.4
-      },
-      {
-       "player": "Bukayo Saka",
-       "pScore": 37.9
-      },
-      {
-       "player": "Anthony Gordon",
-       "pScore": 14.7
-      },
-      {
-       "player": "Declan Rice",
-       "pScore": 14.7
-      },
-      {
-       "player": "Ezri Konsa",
-       "pScore": 14.7
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Yoane Wissa",
-       "pScore": 30.4
-      },
-      {
-       "player": "Brian Cipenga",
-       "pScore": 11.4
-      },
-      {
-       "player": "Fiston Mayele",
-       "pScore": 11.4
-      }
-     ],
-     "eloHome": 2119,
-     "eloAway": 1727
-    },
-    "winner": "England"
-   },
-   {
-    "id": 81,
-    "home": "United States",
-    "away": "Bosnia and Herzegovina",
-    "score": [
-     2,
-     0
-    ],
-    "status": "FT",
-    "date": "Jul 1",
-    "detail": {
-     "xgHome": 1.98,
-     "xgAway": 0.88,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 0,
-       "p": 11.3
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 11.2
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.0
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 9.9
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 7.4
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 6.6
-      }
-     ],
-     "over25": 54.4,
-     "btts": 50.6,
-     "scorersHome": [
-      {
-       "player": "Folarin Balogun",
-       "pScore": 48.4
-      },
-      {
-       "player": "Malik Tillman",
-       "pScore": 35.6
-      },
-      {
-       "player": "Alex Freeman",
-       "pScore": 19.8
-      },
-      {
-       "player": "Auston Trusty",
-       "pScore": 19.8
-      },
-      {
-       "player": "Gio Reyna",
-       "pScore": 19.8
-      },
-      {
-       "player": "Sebastian Berhalter",
-       "pScore": 19.8
-      }
-     ],
-     "scorersAway": [],
-     "eloHome": 1800,
-     "eloAway": 1615
-    },
-    "winner": "United States"
-   },
-   {
-    "id": 82,
-    "home": "Belgium",
-    "away": "Senegal",
-    "score": [
-     3,
-     2
-    ],
-    "status": "AET",
-    "date": "Jul 1",
-    "detail": {
-     "xgHome": 1.89,
-     "xgAway": 0.99,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 0,
-       "p": 10.6
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.5
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 10.1
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 10.0
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 6.3
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 6.3
-      }
-     ],
-     "over25": 54.9,
-     "btts": 53.4,
-     "scorersHome": [
-      {
-       "player": "Charles De Ketelaere",
-       "pScore": 37.7
-      },
-      {
-       "player": "Romelu Lukaku",
-       "pScore": 37.7
-      },
-      {
-       "player": "Leandro Trossard",
-       "pScore": 27.1
-      },
-      {
-       "player": "Youri Tielemans",
-       "pScore": 27.1
-      },
-      {
-       "player": "Alexis Saelemaekers",
-       "pScore": 14.6
-      },
-      {
-       "player": "Hans Vanaken",
-       "pScore": 14.6
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Ismaila Sarr",
-       "pScore": 32.7
-      },
-      {
-       "player": "Habib Diarra",
-       "pScore": 18.0
-      },
-      {
-       "player": "Pape Gueye",
-       "pScore": 18.0
-      },
-      {
-       "player": "Ibrahim Mbaye",
-       "pScore": 9.4
-      },
-      {
-       "player": "Iliman Ndiaye",
-       "pScore": 9.4
-      }
-     ],
-     "eloHome": 1951,
-     "eloAway": 1801
-    },
-    "winner": "Belgium"
-   },
-   {
-    "id": 83,
-    "home": "Portugal",
-    "away": "Croatia",
-    "score": [
-     2,
-     1
-    ],
-    "status": "FT",
-    "date": "Jul 2",
-    "detail": {
-     "xgHome": 1.95,
-     "xgAway": 0.93,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 0,
-       "p": 11.0
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 10.7
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.2
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 10.0
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 7.0
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 6.5
-      }
-     ],
-     "over25": 54.7,
-     "btts": 51.9,
-     "scorersHome": [
-      {
-       "player": "Cristiano Ronaldo",
-       "pScore": 56.6
-      },
-      {
-       "player": "Gon\u00e7alo Ramos",
-       "pScore": 24.3
-      },
-      {
-       "player": "Jo\u00e3o Neves",
-       "pScore": 24.3
-      },
-      {
-       "player": "Nuno Mendes",
-       "pScore": 24.3
-      },
-      {
-       "player": "Rafael Le\u00e3o",
-       "pScore": 24.3
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Ante Budimir",
-       "pScore": 14.4
-      },
-      {
-       "player": "Ivan Peri\u0161i\u0107",
-       "pScore": 14.4
-      },
-      {
-       "player": "Martin Baturina",
-       "pScore": 14.4
-      },
-      {
-       "player": "Nikola Vla\u0161i\u0107",
-       "pScore": 14.4
-      },
-      {
-       "player": "Petar Musa",
-       "pScore": 14.4
-      },
-      {
-       "player": "Petar Su\u010di\u0107",
-       "pScore": 14.4
-      }
-     ],
-     "eloHome": 1925,
-     "eloAway": 1783
-    },
-    "winner": "Portugal"
-   },
-   {
-    "id": 84,
-    "home": "Spain",
-    "away": "Austria",
-    "score": [
-     3,
-     0
-    ],
-    "status": "FT",
-    "date": "Jul 2",
-    "detail": {
-     "xgHome": 3.02,
-     "xgAway": 0.55,
-     "topScorelines": [
-      {
-       "h": 3,
-       "a": 0,
-       "p": 13.4
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 13.3
-      },
-      {
-       "h": 4,
-       "a": 0,
-       "p": 10.1
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 8.8
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 7.4
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 7.3
-      }
-     ],
-     "over25": 68.0,
-     "btts": 40.3,
-     "scorersHome": [
-      {
-       "player": "Mikel Oyarzabal",
-       "pScore": 71.5
-      },
-      {
-       "player": "Mikel Merino",
-       "pScore": 39.5
-      },
-      {
-       "player": "Pedro Porro",
-       "pScore": 39.5
-      },
-      {
-       "player": "Fabi\u00e1n Ruiz Pe\u00f1a",
-       "pScore": 22.2
-      },
-      {
-       "player": "Ferran Torres",
-       "pScore": 22.2
-      },
-      {
-       "player": "Lamine Yamal",
-       "pScore": 22.2
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Marko Arnautovi\u0107",
-       "pScore": 19.8
-      },
-      {
-       "player": "Marcel Sabitzer",
-       "pScore": 10.5
-      },
-      {
-       "player": "Romano Schmid",
-       "pScore": 10.5
-      },
-      {
-       "player": "Sa\u0161a Kalajd\u017ei\u0107",
-       "pScore": 10.5
-      }
-     ],
-     "eloHome": 2188,
-     "eloAway": 1793
-    },
-    "winner": "Spain"
-   },
-   {
-    "id": 85,
-    "home": "Switzerland",
-    "away": "Algeria",
-    "score": [
-     2,
-     0
-    ],
-    "status": "FT",
-    "date": "Jul 2",
-    "detail": {
-     "xgHome": 2.09,
-     "xgAway": 0.75,
-     "topScorelines": [
-      {
-       "h": 2,
-       "a": 0,
-       "p": 12.9
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 12.3
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 9.6
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 9.2
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 8.9
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 6.7
-      }
-     ],
-     "over25": 53.6,
-     "btts": 46.1,
-     "scorersHome": [
-      {
-       "player": "Johan Manzambi",
-       "pScore": 46.5
-      },
-      {
-       "player": "Breel Embolo",
-       "pScore": 34.1
-      },
-      {
-       "player": "Dan Ndoye",
-       "pScore": 34.1
-      },
-      {
-       "player": "Ruben Vargas",
-       "pScore": 34.1
-      },
-      {
-       "player": "Granit Xhaka",
-       "pScore": 18.8
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Riyad Mahrez",
-       "pScore": 25.8
-      },
-      {
-       "player": "Amine Gouiri",
-       "pScore": 13.9
-      },
-      {
-       "player": "Nadhir Benbouali",
-       "pScore": 13.9
-      },
-      {
-       "player": "Rafik Belghali",
-       "pScore": 13.9
-      }
-     ],
-     "eloHome": 1921,
-     "eloAway": 1706
-    },
-    "winner": "Switzerland"
-   },
-   {
-    "id": 86,
-    "home": "Argentina",
-    "away": "Cape Verde",
-    "status": "SCHEDULED",
-    "date": "Jul 3",
-    "detail": {
-     "xgHome": 4.53,
-     "xgAway": 0.4,
-     "topScorelines": [
-      {
-       "h": 4,
-       "a": 0,
-       "p": 15.3
-      },
-      {
-       "h": 5,
-       "a": 0,
-       "p": 13.9
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 13.5
-      },
-      {
-       "h": 6,
-       "a": 0,
-       "p": 10.5
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 8.9
-      },
-      {
-       "h": 4,
-       "a": 1,
-       "p": 6.1
-      }
-     ],
-     "over25": 84.2,
-     "btts": 32.7,
-     "scorersHome": [
-      {
-       "player": "Lionel Messi",
-       "pScore": 89.6
-      },
-      {
-       "player": "Lautaro Mart\u00ednez",
-       "pScore": 57.2
-      },
-      {
-       "player": "Enzo Fern\u00e1ndez",
-       "pScore": 43.2
-      },
-      {
-       "player": "Alexis Mac Allister",
-       "pScore": 24.7
-      },
-      {
-       "player": "Cristian Romero",
-       "pScore": 24.7
-      },
-      {
-       "player": "Giovani Lo Celso",
-       "pScore": 24.7
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Deroy Duarte",
-       "pScore": 9.6
-      },
-      {
-       "player": "H\u00e9lio Varela",
-       "pScore": 9.6
-      },
-      {
-       "player": "Kevin Pina",
-       "pScore": 9.6
-      },
-      {
-       "player": "Sidny Lopes Cabral",
-       "pScore": 9.6
-      }
-     ],
-     "eloHome": 2116,
-     "eloAway": 1586
-    },
-    "pHome": 99.3,
-    "pAway": 0.7,
-    "predicted": "Argentina"
-   },
-   {
-    "id": 87,
-    "home": "Colombia",
-    "away": "Ghana",
-    "status": "SCHEDULED",
-    "date": "Jul 3",
-    "detail": {
-     "xgHome": 2.18,
-     "xgAway": 0.43,
-     "topScorelines": [
-      {
-       "h": 2,
-       "a": 0,
-       "p": 17.5
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 16.1
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 12.7
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 7.6
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 7.4
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 7.0
-      }
-     ],
-     "over25": 48.1,
-     "btts": 31.2,
-     "scorersHome": [
-      {
-       "player": "Daniel Mu\u00f1oz",
-       "pScore": 58.2
-      },
-      {
-       "player": "Jaminton Campaz",
-       "pScore": 35.3
-      },
-      {
-       "player": "Jhon Arias",
-       "pScore": 35.3
-      },
-      {
-       "player": "Luis D\u00edaz",
-       "pScore": 35.3
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Caleb Yirenkyi",
-       "pScore": 19.5
-      },
-      {
-       "player": "Derrick Luckassen",
-       "pScore": 19.5
-      }
-     ],
-     "eloHome": 1960,
-     "eloAway": 1582
-    },
-    "pHome": 95.9,
-    "pAway": 4.1,
-    "predicted": "Colombia"
-   },
-   {
-    "id": 88,
-    "home": "Australia",
-    "away": "Egypt",
-    "score": [
-     1,
-     1
-    ],
-    "pens": [
-     2,
-     4
-    ],
-    "status": "PENS",
-    "date": "Jul 3",
-    "detail": {
-     "xgHome": 1.03,
-     "xgAway": 1.12,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 13.4
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 13.0
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 12.0
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 11.6
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 7.5
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 7.3
-      }
-     ],
-     "over25": 36.4,
-     "btts": 43.4,
-     "scorersHome": [
-      {
-       "player": "Connor Metcalfe",
-       "pScore": 40.3
-      },
-      {
-       "player": "Nestory Irankunda",
-       "pScore": 40.3
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Emam Ashour",
-       "pScore": 24.4
-      },
-      {
-       "player": "Mostafa Ziko",
-       "pScore": 24.4
-      },
-      {
-       "player": "Mahmoud Saber",
-       "pScore": 13.1
-      },
-      {
-       "player": "Mohamed Salah",
-       "pScore": 13.1
-      },
-      {
-       "player": "Tr\u00e9z\u00e9guet",
-       "pScore": 13.1
-      },
-      {
-       "player": "Yasser Ibrahim",
-       "pScore": 13.1
-      }
-     ],
-     "eloHome": 1817,
-     "eloAway": 1797
-    },
-    "winner": "Egypt"
-   }
-  ],
-  "r16": [
-   {
-    "id": 89,
-    "date": "Jul 4",
-    "home": "Canada",
-    "away": "Morocco",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 0.86,
-     "xgAway": 1.83,
-     "topScorelines": [
-      {
-       "h": 0,
-       "a": 1,
-       "p": 12.5
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 11.4
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.7
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.8
-      },
-      {
-       "h": 0,
-       "a": 3,
-       "p": 7.0
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 6.8
-      }
-     ],
-     "over25": 50.2,
-     "btts": 48.3,
-     "scorersHome": [
-      {
-       "player": "Jonathan David",
-       "pScore": 27.5
-      },
-      {
-       "player": "Cyle Larin",
-       "pScore": 19.3
-      },
-      {
-       "player": "Nathan Saliba",
-       "pScore": 10.1
-      },
-      {
-       "player": "Promise David",
-       "pScore": 10.1
-      },
-      {
-       "player": "Stephen Eust\u00e1quio",
-       "pScore": 10.1
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Ismael Saibari",
-       "pScore": 42.3
-      },
-      {
-       "player": "Azzedine Ounahi",
-       "pScore": 30.7
-      },
-      {
-       "player": "Soufiane Rahimi",
-       "pScore": 30.7
-      },
-      {
-       "player": "Achraf Hakimi",
-       "pScore": 16.7
-      },
-      {
-       "player": "Gessime Yassine",
-       "pScore": 16.7
-      },
-      {
-       "player": "Issa Diop",
-       "pScore": 16.7
-      }
-     ],
-     "eloHome": 1787,
-     "eloAway": 1974
-    },
-    "pHome": 32.2,
-    "pAway": 67.8,
-    "predicted": "Morocco"
-   },
-   {
-    "id": 90,
-    "date": "Jul 4",
-    "home": "Paraguay",
-    "away": "France",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 0.77,
-     "xgAway": 1.7,
-     "topScorelines": [
-      {
-       "h": 0,
-       "a": 1,
-       "p": 14.4
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 12.2
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 11.1
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.4
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 8.5
-      },
-      {
-       "h": 0,
-       "a": 3,
-       "p": 6.9
-      }
-     ],
-     "over25": 44.6,
-     "btts": 43.8,
-     "scorersHome": [
-      {
-       "player": "Julio Enciso",
-       "pScore": 22.6
-      },
-      {
-       "player": "Mat\u00edas Galarza",
-       "pScore": 22.6
-      },
-      {
-       "player": "Mauricio",
-       "pScore": 22.6
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Kylian Mbapp\u00e9",
-       "pScore": 57.2
-      },
-      {
-       "player": "Ousmane Demb\u00e9l\u00e9",
-       "pScore": 39.9
-      },
-      {
-       "player": "Bradley Barcola",
-       "pScore": 22.5
-      },
-      {
-       "player": "D\u00e9sir\u00e9 Dou\u00e9",
-       "pScore": 8.1
-      }
-     ],
-     "eloHome": 1785,
-     "eloAway": 2007
-    },
-    "pHome": 17.8,
-    "pAway": 82.2,
-    "predicted": "France"
-   },
-   {
-    "id": 91,
-    "date": "Jul 5",
-    "home": "Brazil",
-    "away": "Norway",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 1.92,
-     "xgAway": 1.07,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.4
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 10.0
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 9.7
-      },
-      {
-       "h": 2,
-       "a": 0,
-       "p": 9.3
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 6.4
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 6.0
-      }
-     ],
-     "over25": 57.4,
-     "btts": 56.0,
-     "scorersHome": [
-      {
-       "player": "Vinicius J\u00fanior",
-       "pScore": 53.7
-      },
-      {
-       "player": "Matheus Cunha",
-       "pScore": 43.9
-      },
-      {
-       "player": "Casemiro",
-       "pScore": 17.5
-      },
-      {
-       "player": "Gabriel Martinelli",
-       "pScore": 17.5
-      },
-      {
-       "player": "Neymar",
-       "pScore": 17.5
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Erling Haaland",
-       "pScore": 46.4
-      },
-      {
-       "player": "Andreas Schjelderup",
-       "pScore": 8.5
-      },
-      {
-       "player": "Antonio Nusa",
-       "pScore": 8.5
-      },
-      {
-       "player": "Leo \u00d8stig\u00e5rd",
-       "pScore": 8.5
-      },
-      {
-       "player": "Marcus Pedersen",
-       "pScore": 8.5
-      },
-      {
-       "player": "Thelo Aasgaard",
-       "pScore": 8.5
-      }
-     ],
-     "eloHome": 1945,
-     "eloAway": 1885
-    },
-    "pHome": 72.0,
-    "pAway": 28.0,
-    "predicted": "Brazil"
-   },
-   {
-    "id": 92,
-    "date": "Jul 5",
-    "home": "Mexico",
-    "away": "England",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 0.76,
-     "xgAway": 2.63,
-     "topScorelines": [
-      {
-       "h": 0,
-       "a": 2,
-       "p": 11.9
-      },
-      {
-       "h": 0,
-       "a": 3,
-       "p": 10.4
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 9.1
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.0
-      },
-      {
-       "h": 1,
-       "a": 3,
-       "p": 7.9
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 6.9
-      }
-     ],
-     "over25": 65.1,
-     "btts": 49.2,
-     "scorersHome": [
-      {
-       "player": "Juli\u00e1n Qui\u00f1ones",
-       "pScore": 26.1
-      },
-      {
-       "player": "Ra\u00fal Jim\u00e9nez",
-       "pScore": 20.3
-      },
-      {
-       "player": "Luis Romo",
-       "pScore": 7.3
-      },
-      {
-       "player": "Mateo Ch\u00e1vez",
-       "pScore": 7.3
-      },
-      {
-       "player": "\u00c1lvaro Fidalgo",
-       "pScore": 7.3
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Jude Bellingham",
-       "pScore": 62.0
-      },
-      {
-       "player": "Harry Kane",
-       "pScore": 56.4
-      },
-      {
-       "player": "Bukayo Saka",
-       "pScore": 33.9
-      },
-      {
-       "player": "Anthony Gordon",
-       "pScore": 12.9
-      },
-      {
-       "player": "Declan Rice",
-       "pScore": 12.9
-      },
-      {
-       "player": "Ezri Konsa",
-       "pScore": 12.9
-      }
-     ],
-     "eloHome": 1857,
-     "eloAway": 2119
-    },
-    "pHome": 10.1,
-    "pAway": 89.9,
-    "predicted": "England"
-   },
-   {
-    "id": 93,
-    "date": "Jul 6",
-    "home": "Portugal",
-    "away": "Spain",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 0.74,
-     "xgAway": 2.19,
-     "topScorelines": [
-      {
-       "h": 0,
-       "a": 2,
-       "p": 12.9
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 11.8
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.5
-      },
-      {
-       "h": 0,
-       "a": 3,
-       "p": 9.4
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 8.7
-      },
-      {
-       "h": 1,
-       "a": 3,
-       "p": 7.0
-      }
-     ],
-     "over25": 55.7,
-     "btts": 46.3,
-     "scorersHome": [
-      {
-       "player": "Cristiano Ronaldo",
-       "pScore": 27.1
-      },
-      {
-       "player": "Gon\u00e7alo Ramos",
-       "pScore": 10.0
-      },
-      {
-       "player": "Jo\u00e3o Neves",
-       "pScore": 10.0
-      },
-      {
-       "player": "Nuno Mendes",
-       "pScore": 10.0
-      },
-      {
-       "player": "Rafael Le\u00e3o",
-       "pScore": 10.0
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Mikel Oyarzabal",
-       "pScore": 59.9
-      },
-      {
-       "player": "Mikel Merino",
-       "pScore": 30.6
-      },
-      {
-       "player": "Pedro Porro",
-       "pScore": 30.6
-      },
-      {
-       "player": "Fabi\u00e1n Ruiz Pe\u00f1a",
-       "pScore": 16.7
-      },
-      {
-       "player": "Ferran Torres",
-       "pScore": 16.7
-      },
-      {
-       "player": "Lamine Yamal",
-       "pScore": 16.7
-      }
-     ],
-     "eloHome": 1925,
-     "eloAway": 2188
-    },
-    "pHome": 13.2,
-    "pAway": 86.8,
-    "predicted": "Spain"
-   },
-   {
-    "id": 94,
-    "date": "Jul 6",
-    "home": "United States",
-    "away": "Belgium",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 1.02,
-     "xgAway": 1.83,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.8
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 10.6
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.9
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 9.7
-      },
-      {
-       "h": 1,
-       "a": 3,
-       "p": 6.1
-      },
-      {
-       "h": 0,
-       "a": 3,
-       "p": 5.9
-      }
-     ],
-     "over25": 54.2,
-     "btts": 53.7,
-     "scorersHome": [
-      {
-       "player": "Folarin Balogun",
-       "pScore": 28.8
-      },
-      {
-       "player": "Malik Tillman",
-       "pScore": 20.3
-      },
-      {
-       "player": "Alex Freeman",
-       "pScore": 10.7
-      },
-      {
-       "player": "Auston Trusty",
-       "pScore": 10.7
-      },
-      {
-       "player": "Gio Reyna",
-       "pScore": 10.7
-      },
-      {
-       "player": "Sebastian Berhalter",
-       "pScore": 10.7
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Charles De Ketelaere",
-       "pScore": 36.8
-      },
-      {
-       "player": "Romelu Lukaku",
-       "pScore": 36.8
-      },
-      {
-       "player": "Leandro Trossard",
-       "pScore": 26.3
-      },
-      {
-       "player": "Youri Tielemans",
-       "pScore": 26.3
-      },
-      {
-       "player": "Alexis Saelemaekers",
-       "pScore": 14.2
-      },
-      {
-       "player": "Hans Vanaken",
-       "pScore": 14.2
-      }
-     ],
-     "eloHome": 1800,
-     "eloAway": 1951
-    },
-    "pHome": 24.2,
-    "pAway": 75.8,
-    "predicted": "Belgium"
-   },
-   {
-    "id": 95,
-    "date": "Jul 7",
-    "home": "Argentina",
-    "away": "Egypt",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 2.71,
-     "xgAway": 0.6,
-     "topScorelines": [
-      {
-       "h": 2,
-       "a": 0,
-       "p": 13.7
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 12.4
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 10.1
-      },
-      {
-       "h": 4,
-       "a": 0,
-       "p": 8.4
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 8.2
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 7.4
-      }
-     ],
-     "over25": 63.4,
-     "btts": 42.1,
-     "scorersHome": [
-      {
-       "player": "Lionel Messi",
-       "pScore": 74.2
-      },
-      {
-       "player": "Lautaro Mart\u00ednez",
-       "pScore": 39.8
-      },
-      {
-       "player": "Enzo Fern\u00e1ndez",
-       "pScore": 28.7
-      },
-      {
-       "player": "Alexis Mac Allister",
-       "pScore": 15.6
-      },
-      {
-       "player": "Cristian Romero",
-       "pScore": 15.6
-      },
-      {
-       "player": "Giovani Lo Celso",
-       "pScore": 15.6
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Emam Ashour",
-       "pScore": 13.9
-      },
-      {
-       "player": "Mostafa Ziko",
-       "pScore": 13.9
-      },
-      {
-       "player": "Mahmoud Saber",
-       "pScore": 7.2
-      },
-      {
-       "player": "Mohamed Salah",
-       "pScore": 7.2
-      },
-      {
-       "player": "Tr\u00e9z\u00e9guet",
-       "pScore": 7.2
-      },
-      {
-       "player": "Yasser Ibrahim",
-       "pScore": 7.2
-      }
-     ],
-     "eloHome": 2116,
-     "eloAway": 1797
-    },
-    "pHome": 96.7,
-    "pAway": 3.3,
-    "predicted": "Argentina"
-   },
-   {
-    "id": 96,
-    "date": "Jul 7",
-    "home": "Switzerland",
-    "away": "Colombia",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 0.95,
-     "xgAway": 1.11,
-     "topScorelines": [
-      {
-       "h": 0,
-       "a": 1,
-       "p": 14.2
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 13.4
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 12.8
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 12.1
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 7.8
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 7.4
-      }
-     ],
-     "over25": 33.8,
-     "btts": 41.0,
-     "scorersHome": [
-      {
-       "player": "Johan Manzambi",
-       "pScore": 24.8
-      },
-      {
-       "player": "Breel Embolo",
-       "pScore": 17.3
-      },
-      {
-       "player": "Dan Ndoye",
-       "pScore": 17.3
-      },
-      {
-       "player": "Ruben Vargas",
-       "pScore": 17.3
-      },
-      {
-       "player": "Granit Xhaka",
-       "pScore": 9.0
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Daniel Mu\u00f1oz",
-       "pScore": 35.8
-      },
-      {
-       "player": "Jaminton Campaz",
-       "pScore": 19.9
-      },
-      {
-       "player": "Jhon Arias",
-       "pScore": 19.9
-      },
-      {
-       "player": "Luis D\u00edaz",
-       "pScore": 19.9
-      }
-     ],
-     "eloHome": 1921,
-     "eloAway": 1960
-    },
-    "pHome": 50.2,
-    "pAway": 49.8,
-    "predicted": "Switzerland"
-   }
-  ],
-  "qf": [
-   {
-    "id": 97,
-    "date": "Jul 9",
-    "home": "Morocco",
-    "away": "France",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 1.24,
-     "xgAway": 1.31,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 12.7
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 10.2
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 9.6
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 8.3
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 7.9
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 7.8
-      }
-     ],
-     "over25": 47.0,
-     "btts": 52.0,
-     "scorersHome": [
-      {
-       "player": "Ismael Saibari",
-       "pScore": 31.1
-      },
-      {
-       "player": "Azzedine Ounahi",
-       "pScore": 22.0
-      },
-      {
-       "player": "Soufiane Rahimi",
-       "pScore": 22.0
-      },
-      {
-       "player": "Achraf Hakimi",
-       "pScore": 11.7
-      },
-      {
-       "player": "Gessime Yassine",
-       "pScore": 11.7
-      },
-      {
-       "player": "Issa Diop",
-       "pScore": 11.7
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Kylian Mbapp\u00e9",
-       "pScore": 48.2
-      },
-      {
-       "player": "Ousmane Demb\u00e9l\u00e9",
-       "pScore": 32.6
-      },
-      {
-       "player": "Bradley Barcola",
-       "pScore": 17.9
-      },
-      {
-       "player": "D\u00e9sir\u00e9 Dou\u00e9",
-       "pScore": 6.4
-      }
-     ],
-     "eloHome": 1974,
-     "eloAway": 2007
-    },
-    "pHome": 31.9,
-    "pAway": 68.1,
-    "predicted": "France"
-   },
-   {
-    "id": 98,
-    "date": "Jul 10",
-    "home": "Spain",
-    "away": "Belgium",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 2.09,
-     "xgAway": 0.8,
-     "topScorelines": [
-      {
-       "h": 2,
-       "a": 0,
-       "p": 12.2
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 11.6
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 9.8
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 9.3
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 8.5
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 6.8
-      }
-     ],
-     "over25": 55.0,
-     "btts": 48.3,
-     "scorersHome": [
-      {
-       "player": "Mikel Oyarzabal",
-       "pScore": 58.2
-      },
-      {
-       "player": "Mikel Merino",
-       "pScore": 29.4
-      },
-      {
-       "player": "Pedro Porro",
-       "pScore": 29.4
-      },
-      {
-       "player": "Fabi\u00e1n Ruiz Pe\u00f1a",
-       "pScore": 16.0
-      },
-      {
-       "player": "Ferran Torres",
-       "pScore": 16.0
-      },
-      {
-       "player": "Lamine Yamal",
-       "pScore": 16.0
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Charles De Ketelaere",
-       "pScore": 18.2
-      },
-      {
-       "player": "Romelu Lukaku",
-       "pScore": 18.2
-      },
-      {
-       "player": "Leandro Trossard",
-       "pScore": 12.5
-      },
-      {
-       "player": "Youri Tielemans",
-       "pScore": 12.5
-      },
-      {
-       "player": "Alexis Saelemaekers",
-       "pScore": 6.5
-      },
-      {
-       "player": "Hans Vanaken",
-       "pScore": 6.5
-      }
-     ],
-     "eloHome": 2188,
-     "eloAway": 1951
-    },
-    "pHome": 88.4,
-    "pAway": 11.6,
-    "predicted": "Spain"
-   },
-   {
-    "id": 99,
-    "date": "Jul 11",
-    "home": "Brazil",
-    "away": "England",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 1.19,
-     "xgAway": 1.97,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.0
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.8
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 8.4
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 8.2
-      },
-      {
-       "h": 1,
-       "a": 3,
-       "p": 6.5
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 6.0
-      }
-     ],
-     "over25": 61.1,
-     "btts": 59.9,
-     "scorersHome": [
-      {
-       "player": "Vinicius J\u00fanior",
-       "pScore": 37.9
-      },
-      {
-       "player": "Matheus Cunha",
-       "pScore": 30.1
-      },
-      {
-       "player": "Casemiro",
-       "pScore": 11.2
-      },
-      {
-       "player": "Gabriel Martinelli",
-       "pScore": 11.2
-      },
-      {
-       "player": "Neymar",
-       "pScore": 11.2
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Jude Bellingham",
-       "pScore": 51.6
-      },
-      {
-       "player": "Harry Kane",
-       "pScore": 46.3
-      },
-      {
-       "player": "Bukayo Saka",
-       "pScore": 26.8
-      },
-      {
-       "player": "Anthony Gordon",
-       "pScore": 9.9
-      },
-      {
-       "player": "Declan Rice",
-       "pScore": 9.9
-      },
-      {
-       "player": "Ezri Konsa",
-       "pScore": 9.9
-      }
-     ],
-     "eloHome": 1945,
-     "eloAway": 2119
-    },
-    "pHome": 24.7,
-    "pAway": 75.3,
-    "predicted": "England"
-   },
-   {
-    "id": 100,
-    "date": "Jul 11",
-    "home": "Argentina",
-    "away": "Switzerland",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 2.17,
-     "xgAway": 0.79,
-     "topScorelines": [
-      {
-       "h": 2,
-       "a": 0,
-       "p": 12.3
-      },
-      {
-       "h": 1,
-       "a": 0,
-       "p": 11.4
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 9.7
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 9.0
-      },
-      {
-       "h": 3,
-       "a": 0,
-       "p": 8.9
-      },
-      {
-       "h": 3,
-       "a": 1,
-       "p": 7.0
-      }
-     ],
-     "over25": 56.4,
-     "btts": 48.2,
-     "scorersHome": [
-      {
-       "player": "Lionel Messi",
-       "pScore": 66.2
-      },
-      {
-       "player": "Lautaro Mart\u00ednez",
-       "pScore": 33.4
-      },
-      {
-       "player": "Enzo Fern\u00e1ndez",
-       "pScore": 23.7
-      },
-      {
-       "player": "Alexis Mac Allister",
-       "pScore": 12.7
-      },
-      {
-       "player": "Cristian Romero",
-       "pScore": 12.7
-      },
-      {
-       "player": "Giovani Lo Celso",
-       "pScore": 12.7
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Johan Manzambi",
-       "pScore": 21.0
-      },
-      {
-       "player": "Breel Embolo",
-       "pScore": 14.6
-      },
-      {
-       "player": "Dan Ndoye",
-       "pScore": 14.6
-      },
-      {
-       "player": "Ruben Vargas",
-       "pScore": 14.6
-      },
-      {
-       "player": "Granit Xhaka",
-       "pScore": 7.6
-      }
-     ],
-     "eloHome": 2116,
-     "eloAway": 1921
-    },
-    "pHome": 90.6,
-    "pAway": 9.4,
-    "predicted": "Argentina"
-   }
-  ],
-  "sf": [
-   {
-    "id": 101,
-    "date": "Jul 14",
-    "home": "France",
-    "away": "Spain",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 0.86,
-     "xgAway": 1.88,
-     "topScorelines": [
-      {
-       "h": 0,
-       "a": 1,
-       "p": 12.2
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 11.5
-      },
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.5
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.8
-      },
-      {
-       "h": 0,
-       "a": 3,
-       "p": 7.2
-      },
-      {
-       "h": 0,
-       "a": 0,
-       "p": 6.5
-      }
-     ],
-     "over25": 51.5,
-     "btts": 48.8,
-     "scorersHome": [
-      {
-       "player": "Kylian Mbapp\u00e9",
-       "pScore": 34.9
-      },
-      {
-       "player": "Ousmane Demb\u00e9l\u00e9",
-       "pScore": 22.7
-      },
-      {
-       "player": "Bradley Barcola",
-       "pScore": 12.1
-      },
-      {
-       "player": "D\u00e9sir\u00e9 Dou\u00e9",
-       "pScore": 4.2
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Mikel Oyarzabal",
-       "pScore": 54.3
-      },
-      {
-       "player": "Mikel Merino",
-       "pScore": 26.9
-      },
-      {
-       "player": "Pedro Porro",
-       "pScore": 26.9
-      },
-      {
-       "player": "Fabi\u00e1n Ruiz Pe\u00f1a",
-       "pScore": 14.5
-      },
-      {
-       "player": "Ferran Torres",
-       "pScore": 14.5
-      },
-      {
-       "player": "Lamine Yamal",
-       "pScore": 14.5
-      }
-     ],
-     "eloHome": 2007,
-     "eloAway": 2188
-    },
-    "pHome": 27.7,
-    "pAway": 72.3,
-    "predicted": "Spain"
-   },
-   {
-    "id": 102,
-    "date": "Jul 15",
-    "home": "England",
-    "away": "Argentina",
-    "status": "SCHEDULED",
-    "detail": {
-     "xgHome": 1.33,
-     "xgAway": 1.74,
-     "topScorelines": [
-      {
-       "h": 1,
-       "a": 1,
-       "p": 10.8
-      },
-      {
-       "h": 1,
-       "a": 2,
-       "p": 9.4
-      },
-      {
-       "h": 0,
-       "a": 1,
-       "p": 8.1
-      },
-      {
-       "h": 2,
-       "a": 1,
-       "p": 7.1
-      },
-      {
-       "h": 0,
-       "a": 2,
-       "p": 7.1
-      },
-      {
-       "h": 2,
-       "a": 2,
-       "p": 6.2
-      }
-     ],
-     "over25": 59.1,
-     "btts": 60.6,
-     "scorersHome": [
-      {
-       "player": "Jude Bellingham",
-       "pScore": 38.7
-      },
-      {
-       "player": "Harry Kane",
-       "pScore": 34.2
-      },
-      {
-       "player": "Bukayo Saka",
-       "pScore": 18.9
-      },
-      {
-       "player": "Anthony Gordon",
-       "pScore": 6.7
-      },
-      {
-       "player": "Declan Rice",
-       "pScore": 6.7
-      },
-      {
-       "player": "Ezri Konsa",
-       "pScore": 6.7
-      }
-     ],
-     "scorersAway": [
-      {
-       "player": "Lionel Messi",
-       "pScore": 58.2
-      },
-      {
-       "player": "Lautaro Mart\u00ednez",
-       "pScore": 27.9
-      },
-      {
-       "player": "Enzo Fern\u00e1ndez",
-       "pScore": 19.6
-      },
-      {
-       "player": "Alexis Mac Allister",
-       "pScore": 10.3
-      },
-      {
-       "player": "Cristian Romero",
-       "pScore": 10.3
-      },
-      {
-       "player": "Giovani Lo Celso",
-       "pScore": 10.3
-      }
-     ],
-     "eloHome": 2119,
-     "eloAway": 2116
-    },
-    "pHome": 48.9,
-    "pAway": 51.1,
-    "predicted": "Argentina"
-   }
-  ],
-  "final": {
-   "id": 104,
-   "date": "Jul 19",
-   "home": "Spain",
-   "away": "Argentina",
-   "status": "SCHEDULED",
-   "detail": {
-    "xgHome": 1.36,
-    "xgAway": 1.35,
-    "topScorelines": [
-     {
-      "h": 1,
-      "a": 1,
-      "p": 12.2
-     },
-     {
-      "h": 1,
-      "a": 0,
-      "p": 9.1
-     },
-     {
-      "h": 0,
-      "a": 1,
-      "p": 9.0
-     },
-     {
-      "h": 2,
-      "a": 1,
-      "p": 8.3
-     },
-     {
-      "h": 1,
-      "a": 2,
-      "p": 8.2
-     },
-     {
-      "h": 0,
-      "a": 0,
-      "p": 6.7
-     }
-    ],
-    "over25": 50.7,
-    "btts": 54.9,
-    "scorersHome": [
-     {
-      "player": "Mikel Oyarzabal",
-      "pScore": 43.2
-     },
-     {
-      "player": "Mikel Merino",
-      "pScore": 20.3
-     },
-     {
-      "player": "Pedro Porro",
-      "pScore": 20.3
-     },
-     {
-      "player": "Fabi\u00e1n Ruiz Pe\u00f1a",
-      "pScore": 10.7
-     },
-     {
-      "player": "Ferran Torres",
-      "pScore": 10.7
-     },
-     {
-      "player": "Lamine Yamal",
-      "pScore": 10.7
-     }
-    ],
-    "scorersAway": [
-     {
-      "player": "Lionel Messi",
-      "pScore": 49.0
-     },
-     {
-      "player": "Lautaro Mart\u00ednez",
-      "pScore": 22.3
-     },
-     {
-      "player": "Enzo Fern\u00e1ndez",
-      "pScore": 15.5
-     },
-     {
-      "player": "Alexis Mac Allister",
-      "pScore": 8.1
-     },
-     {
-      "player": "Cristian Romero",
-      "pScore": 8.1
-     },
-     {
-      "player": "Giovani Lo Celso",
-      "pScore": 8.1
-     }
-    ],
-    "eloHome": 2188,
-    "eloAway": 2116
-   },
-   "pHome": 59.1,
-   "pAway": 40.9,
-   "predicted": "Spain"
-  }
- },
- "champion_probs": {
-  "Spain": 40.8,
-  "Argentina": 27.7,
-  "England": 18.3,
-  "France": 7.7,
-  "Belgium": 1.4,
-  "Brazil": 1.2,
-  "Morocco": 0.9,
-  "Portugal": 0.6,
-  "Colombia": 0.5,
-  "Switzerland": 0.4,
-  "Norway": 0.1,
-  "Canada": 0.1,
-  "United States": 0.0,
-  "Mexico": 0.0,
-  "Paraguay": 0.0
- }
+    "train_window": "2016-01-01 → 2026-06-01",
+    "player_adjustment": "applied to 11 teams; scorer data for 46 teams",
+    "football_data_org": "filled 95 finished matches",
+    "statsbomb_xg": "loaded"
+  },
+  "evaluation_note": "Recorded model-selection output from July 19. The original evaluation included 102 rows despite the 72 group-stage fixtures; duplicate or out-of-window rows may have affected metrics. These are not validated out-of-sample performance figures.",
+  "forecast_note": "Historical snapshots are preserved as recorded, including limitations of the original model data and unresolved earlier results. They are not reconstructed predictions or verified live odds.",
+  "generated_at": "2027-01-02T00:00:00Z",
+  "champion_probs": {}
 }

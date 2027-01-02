@@ -349,4 +349,7 @@ def main():
       "champion_probs":champ_probs},open(OUT,"w"),indent=1)
     print("OK | best:",best["model"],best["log_loss"])
 
-if __name__=="__main__": main()
+if __name__=="__main__":
+    if os.path.exists(OUT) and json.load(open(OUT)).get("archive"):
+        raise SystemExit("Tournament archive is locked. Do not overwrite completed results with simulations.")
+    main()
